@@ -128,7 +128,7 @@ Depois das instruções, a participante perguntou se poderia abrir outra aba e p
 
 Em seguida, abriu links internos, encontrou uma mensagem legislativa e examinou tramitação, multimídia, datas e eventos. Durante essa exploração, afirmou “Nossa, é meio difícil” e chegou a dizer que acreditava que não conseguiria encontrar a informação (11:16–13:26). Depois retornou à área de **Atividade legislativa**, encontrou **Comissões**, localizou a CCJ e então identificou a reunião (13:54–14:26).
 
-Na pergunta final, ela esclareceu que não utilizou a busca global do portal: preferiu navegar por listas porque lhe pareceu mais prático (17:46–18:18). A fala “vou pesquisar CCJ”, registrada às 13:58, ocorre já dentro da área de comissões e é entendida aqui como localização/seleção da comissão, não como uso da busca global.
+Na pergunta final, ela esclareceu que não utilizou a busca global do portal: preferiu navegar por listas porque lhe pareceu mais prático (17:46–18:18). A fala “vou pesquisar CCJ”, registrada às 13:58, ocorre já dentro da área de comissões e é entendida aqui como localização/seleção da comissão, não como uso da busca global. A Tabela 5 sintetiza as ações observadas, as telas acessadas, as falas representativas e os tempos registrados.
 
 | # | Ação observada | Tela/local | Fala ou pensamento | Dificuldade/retorno | Tempo |
 | :---: | --- | --- | --- | --- | :---: |
@@ -219,6 +219,7 @@ Esta página contou com apoio do Google Gemini na organização do material, na 
 | `0.3` | 27/09/2026 | Consolida atributos de treinamento e aprendizagem para integração ao perfil do usuário | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.0` | 27/09/2026 | Incorpora a transcrição: perfil, percurso, tempos, resultado, falas, avaliação e limitações éticas | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) |
 | `1.1` | 03/10/2026 | Nomeia a ferramenta de IA nos agradecimentos e na tabela de contribuição | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) |
+| `1.2` | 29/11/2026 | Adiciona chamada textual explícita para a Tabela 5 (D04) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Referências
 

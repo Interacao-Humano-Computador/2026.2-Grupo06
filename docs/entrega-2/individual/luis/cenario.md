@@ -4,6 +4,8 @@
 
 ## Tabela de contribuição
 
+A Tabela 1 registra a contribuição neste artefato.
+
 | Integrante | Contribuição | Artefato / atividade |
 | --- | --- | --- |
 | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | Identificação e narrativa baseada na sessão | [Narrativa](cenario.md#narrativa) |
@@ -18,6 +20,8 @@
 Este cenário de problema descreve a consulta à pauta e ao resultado de uma reunião da CCJ. O contexto, o percurso, as dificuldades e o desfecho foram consolidados a partir da transcrição da [sessão](entrevista-observacao.md). O nome Marina Alves é fictício e representa o perfil observado, não a participante real.
 
 ## Identificação
+
+A Tabela 2 reúne os campos de identificação do cenário.
 
 | Campo | Registro |
 | --- | --- |
@@ -113,6 +117,7 @@ Esta página contou com apoio do Google Gemini na análise da transcrição, na 
 | `0.3` | 27/09/2026 | Ajusta o título para descrever a situação: Marina erra o caminho até a reunião da CCJ | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.0` | 27/09/2026 | Consolida caminho, reunião, resultado, problemas e avaliação com base na transcrição | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.1` | 03/10/2026 | Nomeia a ferramenta de IA nos agradecimentos e na tabela de contribuição | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) |
+| `1.2` | 29/11/2026 | Adiciona chamadas textuais explícitas para a Tabela 1 e a Tabela 2 (D04) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Referências
 

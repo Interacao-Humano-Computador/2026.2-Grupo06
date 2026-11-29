@@ -4,6 +4,8 @@
 
 ## Tabela de contribuição
 
+A Tabela 1 registra quem atuou neste artefato.
+
 | Integrante | Contribuição | Artefato / atividade |
 | --- | --- | --- |
 | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | Definição da tarefa e HTA | [HTA](analise-tarefas.md#analise-hierarquica-de-tarefas-hta) |
@@ -22,6 +24,8 @@ Esta página modela a tarefa “encontrar a pauta e o resultado de uma reunião 
     Segundo o entrevistador, a participante confirmou a HTA e a CTT sem correções. Essa validação não aparece no arquivo transcrito; por isso, os modelos se apoiam principalmente no comportamento registrado durante a tarefa.
 
 ## Tarefa analisada
+
+A Tabela 2 sintetiza a definição preliminar da tarefa analisada.
 
 | Campo | Registro |
 | --- | --- |
@@ -51,6 +55,8 @@ A HTA decompõe o objetivo em tarefas e subtarefas, ligadas por planos de ordem,
 
 <p class="caption">Tabela 3 — Legenda da HTA.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026), com base em BARBOSA; SILVA (2010, p. 193–196).</p>
+
+A Figura 1 ilustra o diagrama da Análise Hierárquica de Tarefas (HTA).
 
 ```mermaid
 flowchart LR
@@ -98,33 +104,35 @@ flowchart LR
 <p class="caption">Figura 1 — HTA da consulta à pauta e ao resultado de reunião da CCJ.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026), com base na sessão de 27/09/2026.</p>
 
-| ID | Objetivo/operação | Evidência da sessão |
-| --- | --- | --- |
-| 0 | Encontrar pauta e resultado `1 > 2 > 3 > 4 > 5 > 6` | Objetivo geral |
-| 1 | Localizar Atividade legislativa `1.1 > 1.2* > 1.3` | Principal dificuldade: entrada escondida em menu pequeno |
-| 1.1 | Abrir o menu do portal | A participante disse que não pensaria em abri-lo |
-| 1.2 | Explorar alternativa e retornar `*` | Passou por Especiais, Grandes Coberturas, notícia, tramitação, multimídia, datas e eventos |
-| 1.3 | Abrir Atividade legislativa | Encontrada após vários retornos, por volta de 13:54 |
-| 2 | Acessar Comissões e localizar CCJ `2.1 > 2.2` | Caminho bem-sucedido; sem uso da busca global |
-| 2.1 | Abrir Comissões | Opção disponível dentro de Atividade legislativa |
-| 2.2 | Localizar e abrir CCJ | Seleção da Comissão de Constituição, Justiça e Cidadania |
-| 3 | Localizar reunião realizada `3.1 > 3.2` | Passo considerado fácil após entrar na comissão |
-| 3.1 | Escolher uma reunião realizada | 13ª reunião extraordinária, 02/09/2026, 9h |
-| 3.2 | Confirmar os dados | Data, horário, tipo e situação |
-| 4 | Consultar item da pauta `4.1 > 4.2` | Itens numerados e claramente apresentados |
-| 4.1 | Selecionar item numerado | Item sobre alteração da Lei nº 9.605/1998 |
-| 4.2 | Ler assunto previsto | Aumento da pena por maus-tratos a animais |
-| 5 | Interpretar resultado `5.1 > 5.2` | Resultado aparece dentro do próprio item |
-| 5.1 | Ler resultado | Substitutivo definitivamente adotado, sem emendas apresentadas |
-| 5.2 | Relacionar pauta e resultado | Correspondência confirmada pela numeração e organização do item |
-| 6 | Confirmar conclusão | Tarefa concluída integralmente em aproximadamente 8min10s |
+A Tabela 4 detalha cada objetivo e operação da HTA, especificando input, ação, feedback, consequência de falha e evidência da sessão.
+
+| ID | Objetivo/operação | Input | Ação | Feedback | Consequência de falha | Evidência da sessão |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | Encontrar pauta e resultado `1 > 2 > 3 > 4 > 5 > 6` | Demanda de relacionar estudo sobre comissões a uma reunião real | Percorrer navegação até a CCJ, localizar reunião realizada, ler pauta e comparar resultado | Pauta e resultado do mesmo item compreendidos | Não relaciona teoria a caso real nem confirma se a reunião está correta | Objetivo geral |
+| 1 | Localizar Atividade legislativa `1.1 > 1.2* > 1.3` | Página inicial do Portal do Senado aberta | Procurar acesso à área legislativa nos menus e seções do portal | Entrada de Atividade legislativa localizada | Permanece em páginas editoriais e pode desistir da tarefa | Principal dificuldade: entrada escondida em menu pequeno |
+| 1.1 | Abrir o menu do portal | Cabeçalho do Portal do Senado | Identificar e acionar o ícone do menu lateral pequeno | Lista de áreas principais do portal exibida | Não descobre o agrupamento de Atividade legislativa | A participante disse que não pensaria em abri-lo |
+| 1.2 | Explorar alternativa e retornar `*` | Menus e links visíveis na tela inicial e páginas internas | Navegar por seções candidatas e usar o retorno quando o conteúdo não corresponde | Página de notícias ou conteúdo não deliberativo exibida | Consome tempo excessivo em caminhos sem saída e gera frustração | Passou por Especiais, Grandes Coberturas, notícia, tramitação, multimídia, datas e eventos |
+| 1.3 | Abrir Atividade legislativa | Opção "Atividade legislativa" visível no menu | Selecionar a opção "Atividade legislativa" | Submenu/área de Atividade legislativa exibido | Não acessa a lista de comissões permanentes | Encontrada após vários retornos, por volta de 13:54 |
+| 2 | Acessar Comissões e localizar CCJ `2.1 > 2.2` | Área de Atividade legislativa aberta | Entrar em Comissões e localizar a CCJ na listagem | Página institucional da CCJ carregada | Consulta comissão errada ou não encontra a CCJ | Caminho bem-sucedido; sem uso da busca global |
+| 2.1 | Abrir Comissões | Link "Comissões" em Atividade legislativa | Clicar na opção "Comissões" | Lista de comissões do Senado exibida | Não visualiza a relação de comissões permanentes | Opção disponível dentro de Atividade legislativa |
+| 2.2 | Localizar e abrir CCJ | Lista de comissões permanentes | Identificar "Comissão de Constituição, Justiça e Cidadania (CCJ)" e clicar | Página da CCJ com agenda e reuniões exibida | Seleciona outra comissão e obtém dados incompatíveis | Seleção da Comissão de Constituição, Justiça e Cidadania |
+| 3 | Localizar reunião realizada `3.1 > 3.2` | Página da CCJ aberta | Filtrar/buscar reunião já encerrada e conferir metadados | Dados da reunião selecionada exibidos | Analisa reunião futura (sem resultado) ou cancelada | Passo considerado fácil após entrar na comissão |
+| 3.1 | Escolher uma reunião realizada | Lista de reuniões da CCJ | Selecionar uma reunião com situação "Realizada" | Página detalhada da reunião aberta | Abre reunião agendada sem deliberação registrada | 13ª reunião extraordinária, 02/09/2026, 9h |
+| 3.2 | Confirmar os dados | Cabeçalho da reunião selecionada | Conferir data, horário, tipo e situação | Metadados confirmados visualmente | Registra ou interpreta reunião de data/tipo equivocados | Data, horário, tipo e situação |
+| 4 | Consultar item da pauta `4.1 > 4.2` | Página da reunião realizada aberta | Localizar a pauta numerada e ler o assunto previsto de um item | Título e assunto do item visíveis na tela | Escolhe item sem deliberação ou interpreta assunto errado | Itens numerados e claramente apresentados |
+| 4.1 | Selecionar item numerado | Lista numerada de itens da pauta | Localizar um item deliberativo numerado | Bloco completo do item destacado para leitura | Perde a correspondência entre pauta e resultado | Item sobre alteração da Lei nº 9.605/1998 |
+| 4.2 | Ler assunto previsto | Descrição do item selecionado | Ler ementa/assunto previsto na pauta | Compreensão do tema proposto para votação | Não entende o objeto da deliberação | Aumento da pena por maus-tratos a animais |
+| 5 | Interpretar resultado `5.1 > 5.2` | Bloco do item da pauta lido | Ler o texto de resultado e associá-lo ao item | Decisão legislativa compreendida | Confunde resultado de outro item ou não entende o desfecho | Resultado aparece dentro do próprio item |
+| 5.1 | Ler resultado | Seção de resultado dentro do item | Ler o desfecho registrado após a deliberação | Texto do resultado identificado | Desconhece o desfecho da votação na comissão | Substitutivo definitivamente adotado, sem emendas apresentadas |
+| 5.2 | Relacionar pauta e resultado | Assunto previsto e texto do resultado no mesmo item | Comparar tema da pauta com a decisão tomada | Relação causal e numeração confirmadas | Não consegue explicar o resultado com segurança | Correspondência confirmada pela numeração e organização do item |
+| 6 | Confirmar conclusão | Pauta e resultado relacionados | Verbalizar e explicar o que foi encontrado ao entrevistador | Confirmação de que os critérios da tarefa foram atendidos | Encerra a consulta com dados incompletos | Tarefa concluída integralmente em aproximadamente 8min10s |
 
 <p class="caption">Tabela 4 — Decomposição da HTA.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026), com base na transcrição da sessão.</p>
 
 ## Árvore de Tarefas Concorrentes (CTT)
 
-A CTT representa as relações temporais e diferencia tarefas da usuária, do sistema, interativas e abstratas. A iteração representa as tentativas e retornos observados antes de a participante encontrar Atividade legislativa.
+A CTT representa as relações temporais e diferencia tarefas da usuária, do sistema, interativas e abstratas. A iteração representa as tentativas e retornos observados antes de a participante encontrar Atividade legislativa. A Figura 2 apresenta a notação textual da CTT, a Tabela 5 lista os operadores utilizados, a Tabela 6 classifica as tarefas por agente e tipo e a Figura 3 exibe a árvore resultante.
 
 ```text
 ConsultarReuniao =
@@ -228,6 +236,7 @@ Esta página contou com apoio do Google Gemini na análise da transcrição, na 
 | `0.2` | 27/09/2026 | Incorpora o caminho observado e a validação dos modelos relatada pelo entrevistador | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) |
 | `1.0` | 27/09/2026 | Reestrutura HTA e CTT com o percurso, as iterações, os tempos e o resultado da transcrição | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) |
 | `1.1` | 03/10/2026 | Nomeia a ferramenta de IA nos agradecimentos e na tabela de contribuição | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) |
+| `1.2` | 29/11/2026 | Expande a Tabela 4 da HTA com input, ação, feedback e consequência de falha e adiciona chamadas textuais (E2-14 e D04) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Referências
 

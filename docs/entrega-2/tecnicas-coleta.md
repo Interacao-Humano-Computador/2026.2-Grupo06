@@ -4,6 +4,8 @@
 
 ## Tabela de contribuição
 
+A Tabela 1 registra quem atuou neste artefato.
+
 | Integrante | Contribuição | Artefato / atividade |
 | --- | --- | --- |
 | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | Fundamentação da entrevista semiestruturada | [Entrevista](tecnicas-coleta.md#entrevista-semiestruturada) |
@@ -42,7 +44,7 @@ As sessões do grupo não são classificadas automaticamente como estudos de cam
 
 ### Aplicação conjunta
 
-As técnicas são aplicadas na mesma sessão, mas produzem evidências diferentes:
+As técnicas são aplicadas na mesma sessão, mas produzem evidências diferentes, conforme resume a Tabela 2:
 
 | Técnica | Principal evidência | Artefatos alimentados |
 | --- | --- | --- |
@@ -98,6 +100,7 @@ Esta página contou com apoio do Google Gemini na consolidação do material pre
 | `1.4` | 05/10/2026 | Explicita o procedimento de consolidação e sua ligação com escopo, lacunas e rastreabilidade | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.5` | 13/10/2026 | Registra a análise documental do proponente de ideia legislativa, sem nova entrevista | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.6` | 13/10/2026 | Atualiza o procedimento do proponente com a leitura do formulário e da página de ideia publicada | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `1.7` | 29/11/2026 | Adiciona chamadas textuais explícitas para a Tabela 1 e a Tabela 2 (D04) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 
 ## Referências

@@ -4,6 +4,8 @@
 
 ## Tabela de contribuição
 
+A Tabela 1 registra a contribuição neste artefato.
+
 | Integrante | Contribuição | Artefato / atividade |
 | --- | --- | --- |
 | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | Construção e validação da persona | [Descrição](persona.md#descricao-da-persona) |
@@ -85,7 +87,7 @@ A Tabela 2 organiza os oito elementos de Courage e Baxter (2005 apud BARBOSA; SI
 
 ## Validação com a participante
 
-Em 27/09/2026, Luís Henrique informou ter apresentado todas as características da persona à participante. Segundo seu relato, ela respondeu que a persona estava correta e não solicitou alterações. Como essa etapa não aparece no arquivo de 20min28s, não há fala textual verificável para citar.
+Em 27/09/2026, Luís Henrique informou ter apresentado todas as características da persona à participante. Segundo seu relato, ela respondeu que a persona estava correta e não solicitou alterações. Como essa etapa não aparece no arquivo de 20min28s, não há fala textual verificável para citar. A Tabela 3 registra essa situação inicial de validação.
 
 | Data | Resultado informado | Correções solicitadas | Evidência textual |
 | :---: | --- | --- | --- |
@@ -107,6 +109,7 @@ Esta página contou com apoio do Google Gemini na organização da persona, na a
 | `0.3` | 27/09/2026 | Confirma Marina Alves como persona primária do elenco | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.0` | 27/09/2026 | Consolida a persona com a transcrição, fala representativa e retrato fictício | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.1` | 03/10/2026 | Nomeia a ferramenta de IA nos agradecimentos e na tabela de contribuição | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) |
+| `1.2` | 29/11/2026 | Adiciona chamadas textuais explícitas para a Tabela 1 e a Tabela 3 (D04) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Referências
 
