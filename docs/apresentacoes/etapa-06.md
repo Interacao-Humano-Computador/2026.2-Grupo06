@@ -10,6 +10,7 @@ A Tabela 1 registra a contribuição neste artefato.
 | --- | --- | --- |
 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | Organização da apresentação e vídeo individual | [Vídeo de Caio](#caio-breno-de-souza-bezerra) |
 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | Inclusão do vídeo da apresentação individual de Bruno | [Vídeo de Bruno](#bruno-ferreira-dornelas) |
+| [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | Vídeo individual da apresentação de Israel | [Vídeo de Israel](#israel-soares-de-paiva) |
 | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | Vídeo individual da apresentação | [Vídeo de Luís](#luis-henrique-luna-de-arruda) |
 | Codex (OpenAI) / Antigravity (Google DeepMind) | Apoio à consulta bibliográfica, redação, telas e organização | [Agradecimentos](#agradecimentos) |
 
@@ -80,11 +81,26 @@ Cada pessoa incorpora a própria gravação na seção correspondente. A página
 
 ### Israel Soares de Paiva
 
-- Vídeo individual da apresentação da Etapa 6: [Vídeo](https://www.youtube.com/watch?v=iwQLsozWMsI).
-- Categoria do Youtube: Não Listado
-- Data da Gravação:03/11/2026
-- Duração:4 min 4 s
+- Categoria no YouTube: **não listado**
+- Link: [https://www.youtube.com/watch?v=iwQLsozWMsI](https://www.youtube.com/watch?v=iwQLsozWMsI)
+- Data da gravação: 03/11/2026
+- Duração: 4 min 4 s
 - Participante: Israel Soares de Paiva
+- Percurso: [índice individual](../entrega-6/individual/israel/index.md), [relato do protótipo de papel](../entrega-6/individual/israel/relato-prototipo-papel.md), [planejamento da avaliação de alta fidelidade](../entrega-6/individual/israel/planejamento-avaliacao-alta-fidelidade.md) e [planejamento do relato de alta fidelidade](../entrega-6/individual/israel/planejamento-relato-alta-fidelidade.md)
+
+??? note "Vídeo — Apresentação da Etapa 6, Israel Soares de Paiva"
+
+    <div style="position: relative; width: 100%; padding-bottom: 56.25%; margin: 1.5rem 0; height: 0; overflow: hidden; border-radius: 0.8rem; box-shadow: 0 8px 24px rgba(10, 35, 66, 0.12);">
+      <iframe
+        loading="lazy"
+        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+        src="https://www.youtube-nocookie.com/embed/iwQLsozWMsI"
+        title="Apresentação da Etapa 6 — Israel Soares de Paiva"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+      </iframe>
+    </div>
 
 ### Luís Henrique Luna de Arruda
 
@@ -127,6 +143,7 @@ A Tabela 2 registra a versão deste artefato.
 | `0.4` | 03/11/2026 | Inclui a gravação individual de Luís | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `0.5` | 03/11/2026 | Inclusão do vídeo da apresentação individual de Bruno Ferreira Dornelas | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
 | `0.6` | 26/11/2026 | Confere os quatro links publicados e explicita a pendência do vídeo individual de Heitor (D09) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) (designado) |
+| `0.7` | 29/11/2026 | Incorpora o player do vídeo individual de Israel e atualiza Tabela 1 e percurso (D09) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 
 <p class="caption">Tabela 2 — Histórico de versão.</p>

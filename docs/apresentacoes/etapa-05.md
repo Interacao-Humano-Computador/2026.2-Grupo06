@@ -12,7 +12,7 @@ A Tabela 1 concentra a contribuição da Entrega 5. Cada linha é uma atividade,
 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | Relatos do storyboard e da análise de tarefas e planejamentos do protótipo de papel (envio de ideia legislativa — Camila Nogueira) | [Recorte individual](../entrega-5/individual/caio/index.md) |
 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | Página da apresentação e vídeo individual | [Vídeo de Caio](#caio-breno-de-souza-bezerra) |
 | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | Apresentação individual da Etapa 5 (Participação em Evento Interativo — Letícia Oliveira) | [Vídeo de Heitor](#heitor-pinheiro-goncalves-das-chagas) |
-| [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | Relatos do storyboard e da análise de tarefas e planejamentos do protótipo de papel (agendamento de visita ao Senado — Marta Oliveira) | [Recorte individual](../entrega-5/individual/israel/index.md) |
+| [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | Relatos do storyboard e da análise de tarefas, planejamentos do protótipo de papel e vídeo individual (agendamento de visita ao Senado — Marta Oliveira) | [Recorte individual](../entrega-5/individual/israel/index.md) · [Vídeo de Israel](#israel-soares-de-paiva) |
 | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | Modelagem HTA/CTT, inspeção documental e relatos das entrevistas sobre plenárias; gravação do piloto em conjunto com Caio | [Recorte individual](../entrega-5/individual/luis/index.md), [vídeos e transcrições](#gravacoes-do-recorte-de-luis) |
 | Grok (xAI) | Apoio à estruturação da página de apresentação | [Agradecimentos](#agradecimentos) |
 
@@ -95,8 +95,24 @@ Cada pessoa incorpora a própria gravação de apresentação na seção corresp
 ### Israel Soares de Paiva
 
 - Categoria no YouTube: **não listado**
-- Link: [https://youtu.be/SpN5dZkSQtQ?si=F-_A5U-GEj2wBvzU](https://youtu.be/SpN5dZkSQtQ?si=F-_A5U-GEj2wBvzU).
+- Link: [https://youtu.be/SpN5dZkSQtQ?si=F-_A5U-GEj2wBvzU](https://youtu.be/SpN5dZkSQtQ?si=F-_A5U-GEj2wBvzU)
 - Data da gravação: 25/10/2026
+- Participante: Israel Soares de Paiva
+- Percurso: [recorte individual](../entrega-5/individual/israel/index.md), [relato do storyboard](../entrega-5/individual/israel/relato-storyboard.md), [relato da análise de tarefas](../entrega-5/individual/israel/relato-analise-tarefas.md), [planejamento da avaliação](../entrega-5/individual/israel/planejamento-avaliacao-prototipo-papel.md) e [planejamento do relato](../entrega-5/individual/israel/planejamento-relato-prototipo-papel.md)
+
+??? note "Vídeo — Apresentação da Etapa 5, Israel Soares de Paiva"
+
+    <div style="position: relative; width: 100%; padding-bottom: 56.25%; margin: 1.5rem 0; height: 0; overflow: hidden; border-radius: 0.8rem; box-shadow: 0 8px 24px rgba(10, 35, 66, 0.12);">
+      <iframe
+        loading="lazy"
+        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+        src="https://www.youtube-nocookie.com/embed/SpN5dZkSQtQ"
+        title="Apresentação da Etapa 5 — Israel Soares de Paiva"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+      </iframe>
+    </div>
 
 ### Luís Henrique Luna de Arruda
 
@@ -179,6 +195,7 @@ Grok (xAI) apoiou a estruturação desta página conforme as informações forne
 | `0.4` | 25/10/2026 | Inclui a gravação individual de apresentação de Heitor Pinheiro Gonçalves das Chagas | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `0.5` | 25/10/2026 | Inclui a gravação individual da apresentação de Luís Henrique | Luís Henrique Luna de Arruda | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `0.6` | 25/11/2026 | Atualiza recorte e vínculos de Bruno na Tabela 1 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
+| `0.7` | 29/11/2026 | Incorpora o player do vídeo individual de Israel Soares de Paiva e padroniza seu registro (D09) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Referências
 
