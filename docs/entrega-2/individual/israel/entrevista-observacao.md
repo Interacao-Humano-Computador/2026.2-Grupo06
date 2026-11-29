@@ -34,7 +34,7 @@ A Tabela 2 caracteriza a participante sem identificá-la.
 | Descrição | 47 anos, servidora pública. Acompanha notícias diariamente pela internet e por jornal. Usa o celular como dispositivo principal, mas recorreu ao computador para a tarefa observada |
 | Tarefa de interesse | Verificar a disponibilidade do auditório do Senado; de forma secundária, acompanhar leis e projetos de seu interesse |
 | Recrutamento | Por conveniência, na rede de contatos do entrevistador. Há relação pessoal próxima, registrada como limitação nesta página |
-| Data, local e duração | 29/07 na casa do participante, duração de 21 minutos e 40 segundos |
+| Data, local e duração | 27/09/2026, presencialmente na residência da participante, duração de 21 minutos e 40 segundos |
 
 <p class="caption">Tabela 2 — Caracterização da participante.</p>
 <p class="source">Fonte: elaboração do autor (2026).</p>
@@ -52,10 +52,10 @@ A Tabela 3 mostra a estrutura da sessão.
 
 | Parte | Atividade | Duração prevista | Duração real | Alimenta |
 | :---: | --- | :---: | :---: | --- |
-| — | Abertura: TCLE e permissão de gravação | - | - | - |
-| 1 | Entrevista semiestruturada | 5:45 | 5:08 | |
-| 2 | Observação da tarefa (verificar disponibilidade do auditório), com relato em voz alta | 3:00 | 2:38 | |
-| 3 | Validação da persona com a participante | 3:00 | 3:38 | |
+| — | Abertura: TCLE e permissão de gravação | — | — | [Aspectos éticos](../../etica.md) |
+| 1 | Entrevista semiestruturada | 5:45 | 5:08 | [Perfil do usuário](../../perfil-usuario.md), [persona](persona.md) e [cenário](cenario.md) |
+| 2 | Observação da tarefa (verificar disponibilidade do auditório), com relato em voz alta | 3:00 | 2:38 | [Cenário](cenario.md) e [análise de tarefas](analise-tarefas.md) |
+| 3 | Validação da persona com a participante | 3:00 | 3:38 | [Persona](persona.md) |
 
 <p class="caption">Tabela 3 — Estrutura da sessão.</p>
 <p class="source">Fonte: elaboração do autor (2026).</p>
@@ -64,7 +64,7 @@ A Tabela 3 mostra a estrutura da sessão.
 
 - [x] TCLE apresentado antes da sessão, com via assinada para a participante e para o entrevistador.
 - [x] Permissão para gravar pedida antes de a gravação começar.
-- [x] TCLE assinado (registrar data e meio de assinatura).[cópia do TCLE assinado](../../../assets/docs/tcle/tcle-israel-assinado.pdf)
+- [x] TCLE assinado em 27/09/2026, via assinatura digital gov.br ([cópia do TCLE assinado](../../../assets/docs/tcle/tcle-israel-assinado.pdf)).
 - [x] Nenhuma informação interna ou sigilosa do trabalho da participante coletada.
 - [x] Participante pode pular perguntas, pedir pausa ou encerrar a sessão a qualquer momento.
 - [x] Participante vê como seus dados foram usados antes da publicação.
@@ -113,7 +113,7 @@ A Tabela 5 registra os passos observados.
 
 ### Limitações da coleta
 
-O relato da tentativa de localizar o auditório e o relato do comportamento de busca por informações de um senador vêm de momentos diferentes da entrevista, e não necessariamente da mesma tentativa observada; a ordem exata dos passos na Tabela 5 é uma reconstrução razoável, não uma transcrição cronológica precisa. Datas, local, duração e forma de recrutamento da sessão ainda não estão registrados nesta página.
+O relato da tentativa de localizar o auditório e o relato do comportamento de busca por informações de um senador vêm de momentos diferentes da entrevista, e não necessariamente da mesma tentativa observada; a ordem exata dos passos na Tabela 5 é uma reconstrução razoável, não uma transcrição cronológica precisa.
 
 ### Atributos para o perfil do usuário
 

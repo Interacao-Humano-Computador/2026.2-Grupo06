@@ -297,18 +297,28 @@ A Tabela 11 registra as atividades efetivamente realizadas, com suas datas e res
 | Ajustes finais do GitHub Pages | Caio Breno | 05/09/2026 | 06/09/2026 | Concluída |
 | Gravação da apresentação | Bruno Ferreira, Caio Breno, Heitor Pinheiro, Israel Soares e Luis Henrique | 05/09/2026 | 06/09/2026 | Concluída |
 | Edição e publicação do vídeo | Bruno Ferreira | 05/09/2026 | 06/09/2026 | Concluída |
+| Elaboração do elenco de personas e consolidação dos cenários | Caio Breno de Souza Bezerra | 21/09/2026 | 27/09/2026 | [Elenco de personas](../entrega-2/elenco-personas.md) e [Cenários](../entrega-2/cenarios.md) concluídos; revisão de Bruno Ferreira |
+| Entrevista e observação P1, persona, cenário e análise de tarefas | Bruno Ferreira Dornelas | 21/09/2026 | 27/09/2026 | [Trabalho individual P1](../entrega-2/individual/bruno/entrevista-observacao.md) concluído em 27/09; revisão de Caio Breno |
+| Entrevista e observação P2, persona, cenário e análise de tarefas | Caio Breno de Souza Bezerra | 24/09/2026 | 27/09/2026 | [Trabalho individual P2](../entrega-2/individual/caio/entrevista-observacao.md) concluído com sessão em 24/09 |
+| Fundamentação e estruturação da análise de tarefas (HTA e CTT) | Heitor Pinheiro Gonçalves das Chagas | 25/09/2026 | 27/09/2026 | [Análise de tarefas](../entrega-2/analise-tarefas.md) concluída; revisão de Caio Breno |
+| Entrevista e observação P3, persona, cenário e análise de tarefas | Heitor Pinheiro Gonçalves das Chagas | 25/09/2026 | 27/09/2026 | [Trabalho individual P3](../entrega-2/individual/heitor/entrevista-observacao.md) concluído com sessão em 25/09; revisão de Caio Breno |
+| Consolidação e fundamentação do perfil do usuário | Bruno Ferreira Dornelas | 26/09/2026 | 27/09/2026 | [Perfil do usuário](../entrega-2/perfil-usuario.md) concluído; revisão de Caio Breno |
+| Aspectos éticos de pesquisas com pessoas | Israel Soares de Paiva | 26/09/2026 | 27/09/2026 | [Aspectos éticos](../entrega-2/etica.md) concluído; revisão de Bruno Ferreira |
+| Entrevista e observação P4, persona, cenário e análise de tarefas | Israel Soares de Paiva | 26/09/2026 | 27/09/2026 | [Trabalho individual P4](../entrega-2/individual/israel/entrevista-observacao.md) concluído; revisão de Bruno Ferreira e Caio Breno |
 | Preparação do perfil e do roteiro de entrevista | Luís Henrique Luna de Arruda | 27/09/2026 | 27/09/2026 | Concluída |
 | Entrevista e observação da participante P5 | Luís Henrique Luna de Arruda | 27/09/2026 | 27/09/2026 | Sessão concluída das 15h40 às 16h06; transcrição incorporada |
 | Elaboração da persona e do cenário | Luís Henrique Luna de Arruda | 27/09/2026 | 27/09/2026 | Concluída com dados da transcrição e validação registrada como relato do entrevistador |
 | Elaboração da HTA e da CTT | Luís Henrique Luna de Arruda | 27/09/2026 | 27/09/2026 | Concluída e ajustada ao percurso observado |
 | Documentação das técnicas de coleta e evidências bibliográficas | Luís Henrique Luna de Arruda | 27/09/2026 | 27/09/2026 | Concluída |
 | Integração dos artefatos individuais ao GitHub Pages | Luís Henrique Luna de Arruda | 27/09/2026 | 27/09/2026 | Integração concluída; revisão de Bruno Ferreira |
+| Gravação e publicação da apresentação da Etapa 2 | Bruno Ferreira, Caio Breno, Heitor Pinheiro, Israel Soares e Luís Henrique (página por Heitor Pinheiro) | 27/09/2026 | 27/09/2026 | Vídeo não listado publicado na [Apresentação da Etapa 2](../apresentacoes/etapa-02.md); revisão de Caio Breno |
 | Inspeção da Etapa 2 do Grupo 05 (Grupo −1) | Luís Henrique Luna de Arruda | 30/09/2026 | 01/10/2026 | Lista de verificação preenchida a partir da transcrição da reunião |
 | Individualização dos responsáveis no cronograma e ajuste das ferramentas (Issues #16 e #25) | Heitor Pinheiro | 03/10/2026 | 03/10/2026 | Concluída; revisão de Israel Soares |
 | Aplicação do feedback do monitor nas listas, atas e artefatos das Etapas 1 e 2 | Caio Breno | 03/10/2026 | 03/10/2026 | Concluída (incluindo publicação da [Ata 02](../atas/ata-02.md)) |
 | Abertura das páginas da Etapa 3 e características da plataforma (item 10) | Caio Breno | 03/10/2026 | 03/10/2026 | [Índice da Etapa 3](../entrega-3/index.md) e [Características da plataforma](../entrega-3/plataforma.md) concluídos; revisão de Luís Henrique e Bruno Ferreira |
 | Reunião de alinhamento da Etapa 3 e publicação da Ata 03 | Bruno Ferreira, Caio Breno, Heitor Pinheiro, Israel Soares e Luís Henrique (ata por Bruno Ferreira) | 03/10/2026 | 03/10/2026 | Reunião via Google Meet das 20:00 às 20:40 registrada na [Ata 03](../atas/ata-03.md); revisão de Heitor Pinheiro |
 | Publicação do modelo de TCLE e revisão ética da Etapa 2 | Israel Soares | 04/10/2026 | 05/10/2026 | [Modelo de TCLE](../assets/docs/tcle/tcle-modelo.pdf) vinculado em [Aspectos éticos](../entrega-2/etica.md); revisão de Heitor Pinheiro |
+| Correção da Etapa 2: perfil documental Proponente de ideia legislativa | Caio Breno de Souza Bezerra | 13/10/2026 | 13/10/2026 | [Análise documental do Proponente](../entrega-2/individual/caio/perfil-2/analise-documental.md) e integração aos artefatos da Etapa 2; revisão de Bruno Ferreira |
 | Metas de usabilidade, indicadores, faixas e razão da seleção (itens 13 e 14) | Bruno Ferreira Dornelas | 04/10/2026 | 06/10/2026 | [Metas de usabilidade](../entrega-3/metas-usabilidade.md) (`M0`–`M6`) e rastreabilidade concluídas; revisão de Caio Breno |
 | Guia de estilo do projeto, estrutura e correspondência com o portal (itens 15, 16 e 17) | Heitor Pinheiro Gonçalves das Chagas | 05/10/2026 | 05/10/2026 | [Guia de estilo](../entrega-3/guia-de-estilo.md) concluído; revisão de Caio Breno e Bruno Ferreira |
 | Correção da Etapa 2: novo perfil Professor por análise documental e consolidação dos perfis | Bruno Ferreira Dornelas | 05/10/2026 | 05/10/2026 | [Análise documental do Professor](../entrega-2/individual/bruno/perfil-2/analise-documental.md) e integração em [Perfil do usuário](../entrega-2/perfil-usuario.md); revisão de Caio Breno |
@@ -416,6 +426,7 @@ A equipe agradece o apoio do Codex (OpenAI), do Google Gemini e do Antigravity (
 | `2.14` | 26/11/2026 | Registra no cronograma executado as atividades da Etapa 4 de Caio, Heitor, Israel e as sessões coletivas de apresentação e inspeção | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `2.15` | 26/11/2026 | Acrescenta datas e responsáveis da execução das Etapas 6 e 7 com links às sessões, versões e atas (D06) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) (designado) |
 | `2.16` | 26/11/2026 | Localiza as três sessões de papel de Heitor e explicita as janelas de coleta documentadas na Etapa 7 (D06) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) (designado) |
+| `2.17` | 29/11/2026 | Consolida na Tabela 11 as entregas individuais e coletivas faltantes da Etapa 2 (D06) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Referências
 

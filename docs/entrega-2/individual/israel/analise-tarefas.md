@@ -211,7 +211,7 @@ A Tabela 5 apresenta os operadores temporais da CTT utilizados nesta modelagem.
 
 ### Notação textual formal da CTT
 
-A especificação textual formal da tarefa de agendamento de visita é apresentada a seguir:
+A Figura 2 apresenta a especificação textual formal da tarefa de agendamento de visita na notação CTT:
 
 ```text
 AgendarVisitaSenado = 

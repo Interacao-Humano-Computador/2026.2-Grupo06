@@ -35,7 +35,7 @@ A **Análise de Tarefas** é uma etapa essencial na área de Interação Humano-
 
 > "Uma análise de tarefas é utilizada para se ter um entendimento sobre qual é o trabalho dos usuários, como eles o realizam e por quê. Nesse tipo de análise, o trabalho é definido em termos dos objetivos que os usuários querem ou precisam atingir. Segundo Diaper (2003), a análise de tarefas é 'a expressão utilizada no campo da ergonomia, que inclui IHC, para representar todos os métodos de coletar, classificar e interpretar dados sobre o desempenho de um sistema que possua ao menos uma pessoa como componente' (p. 14)."
 
-O principal objetivo dessa análise é compreender as intenções e o contexto do usuário ao interagir com o sistema, decompondo suas ações para facilitar o mapeamento de requisitos e a tomada de decisões de design.
+O principal objetivo dessa análise é compreender as intenções e o contexto do usuário ao interagir com o sistema, decompondo suas ações para facilitar o mapeamento de requisitos e a tomada de decisões de design. A Figura 1 reproduz a definição de Análise de Tarefas na literatura.
 
 ??? note "Figura 1 — Definição de Análise de Tarefas."
 
@@ -52,6 +52,8 @@ A técnica HTA (*Hierarchical Task Analysis*) busca mapear a estrutura hierárqu
 
 > "A Análise Hierárquica de Tarefas (HTA - *Hierarchical Task Analysis*) foi desenvolvida na década de 1960 para entender as competências e habilidades exibidas em tarefas complexas e não repetitivas, bem como para auxiliar na identificação de problemas de desempenho (Annett, 2003; Annett e Duncan, 1967). Ela ajuda a relacionar o que as pessoas fazem (ou se recomenda que façam), por que o fazem, e quais as consequências caso não o façam corretamente." (BARBOSA; SILVA, 2010, p. 192).
 
+A Figura 2 apresenta o trecho de referência sobre a Análise Hierárquica de Tarefas (HTA).
+
 ??? note "Figura 2 — Definição da Análise Hierárquica de Tarefas (HTA)."
 
     ![Definição de HTA](../assets/img/referencias/barbosa-hta.png)
@@ -61,7 +63,7 @@ A técnica HTA (*Hierarchical Task Analysis*) busca mapear a estrutura hierárqu
 
 ### ConcurTaskTrees (CTT)
 
-A técnica CTT (*ConcurTaskTrees*) complementa a HTA, oferecendo um modelo visual baseado na engenharia de software e na ergonomia cognitiva, que permite analisar a interface através das relações temporais e lógicas das tarefas (PATERNÒ, 2000). O CTT é utilizado para modelar características essenciais da interação contemporânea, como paralelismo, ordenação sequencial, escolha, desativação e interrupção entre as tarefas executadas tanto pelo usuário quanto pelo sistema.
+A técnica CTT (*ConcurTaskTrees*) complementa a HTA, oferecendo um modelo visual baseado na engenharia de software e na ergonomia cognitiva, que permite analisar a interface através das relações temporais e lógicas das tarefas (PATERNÒ, 2000). O CTT é utilizado para modelar características essenciais da interação contemporânea, como paralelismo, ordenação sequencial, escolha, desativação e interrupção entre as tarefas executadas tanto pelo usuário quanto pelo sistema. A Figura 3 ilustra a representação dessa técnica.
 
 ??? note "Figura 3 — Representação da técnica ConcurTaskTrees (CTT)."
 
@@ -108,6 +110,7 @@ Esta página contou com o auxílio do ChatGPT (OpenAI GPT-4o) na estruturação 
 | `1.4` | 13/10/2026 | Atualiza a tarefa de Camila com o acompanhamento por e-mail e pela página da ideia publicada | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.5` | 22/10/2026 | Atualiza a tarefa de Israel Soares para a funcionalidade oficial de Agendamento de Visita ao Senado | [Israel Soares](https://github.com/IsraelSoares-25) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.6` | 24/10/2026 | Registra nota sobre evolução de escopo da tarefa de Letícia Oliveira para a Etapa 4 | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
+| `1.7` | 29/11/2026 | Adiciona chamadas textuais explícitas para as Figuras 1, 2 e 3 (D04) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 
 ## Referências

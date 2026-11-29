@@ -24,12 +24,12 @@ Marta Oliveira representa a cidadã que acessa o Portal do Senado Federal para u
 
 ## Descrição da persona
 
-Uma persona é um personagem fictício que representa um usuário típico, não a pessoa entrevistada (BARBOSA; SILVA, 2010, p. 176). O nome e o retrato de Marta Oliveira são inventados; o restante é o tipo que a [sessão](entrevista-observacao.md#resultados) revelou.
+Uma persona é um personagem fictício que representa um usuário típico, não a pessoa entrevistada (BARBOSA; SILVA, 2010, p. 176). O nome e o retrato de Marta Oliveira são inventados; o restante é o tipo que a [sessão](entrevista-observacao.md#resultados) revelou. A Figura 1 é o retrato ilustrativo fictício da persona.
 
 ??? note "Figura 1 — Retrato fictício de Marta Oliveira."
 
     <div class="persona-card">
-      <img class="no-lightbox" src="" alt="Retrato fictício de uma mulher de meia-idade, usado como Marta Oliveira.">
+      <img class="no-lightbox" src="../../../../assets/img/personas/marta-oliveira.svg" alt="Retrato ilustrativo fictício de uma mulher de 47 anos em traje social azul-marinho, usado como Marta Oliveira.">
       <div>
         <p class="persona-kicker">Servidora pública</p>
         <p class="persona-name">Marta Oliveira</p>
@@ -38,7 +38,7 @@ Uma persona é um personagem fictício que representa um usuário típico, não 
     </div>
 
     <p class="caption">Figura 1 — Retrato fictício de Marta Oliveira.</p>
-    <p class="source">Fonte: retrato gerado por inteligência artificial para esta persona (2026). Não é a participante.</p>
+    <p class="source">Fonte: retrato ilustrativo fictício elaborado para esta persona (2026). Não é a participante.</p>
 
 Marta Oliveira tem 47 anos e é servidora pública. Acompanha notícias diariamente pela internet e pelo jornal, e usa o celular como dispositivo principal no dia a dia — mas recorre ao computador quando a tarefa exige maior concentração ou preenchimento de formulários, como em portais institucionais. Não possui familiaridade técnica aprofundada com a estrutura organizacional do Poder Legislativo: quando encontra obstáculos ou informações ambíguas, prefere recorrer a canais de apoio ou desiste momentaneamente.
 
@@ -104,7 +104,7 @@ A Tabela 3 registra o resultado da validação.
 
 | Data | Confirmado pela participante | Corrigido a pedido da participante | Versão final aprovada |
 | :---: | --- | --- | :---: |
-| 27/09 | Sim | Sim | Sim |
+| 27/09/2026 | Sim | Sim | Sim |
 
 <p class="caption">Tabela 3 — Registro da validação da persona.</p>
 <p class="source">Fonte: elaboração do autor (2026).</p>
@@ -123,6 +123,7 @@ Esta página contou com o apoio do Google Gemini na formatação Markdown, na tr
 | `0.4` | 03/10/2026 | Nomeia a ferramenta de IA nos agradecimentos e na tabela de contribuição | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.0` | 05/10/2026 | Atualiza referência para Lucas e limita a justificativa do status secundário à hipótese de design | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `2.0` | 22/10/2026 | Adaptação da persona para a funcionalidade oficial de Agendamento de Visita ao Senado Federal | [Israel Soares](https://github.com/IsraelSoares-25) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `2.1` | 29/11/2026 | Adiciona chamada textual explícita e retrato ilustrativo fictício da Figura 1 (D04) e padroniza a data de validação | [Israel Soares](https://github.com/IsraelSoares-25) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Referências
 

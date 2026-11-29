@@ -31,6 +31,7 @@ Este artefato reúne as informações e a gravação da apresentação da Etapa 
 - Categoria no YouTube: **não listado**
 - Link: [https://youtu.be/Sw4IeebXzRQ](https://youtu.be/Sw4IeebXzRQ)
 - Data da gravação: 27/09/2026
+- Participantes: Bruno Ferreira Dornelas, Caio Breno de Souza Bezerra, Heitor Pinheiro Gonçalves das Chagas, Israel Soares de Paiva e Luís Henrique Arruda Luna
 
 ??? note "Vídeo — Apresentação da Etapa 2 do Grupo 06"
 
@@ -62,6 +63,7 @@ Este artefato reúne as informações e a gravação da apresentação da Etapa 
 | :---: | :---: | --- | --- | --- |
 | `1.0` | 27/09/2026 | Criação da página da Apresentação da Etapa 2, consolidação das contribuições e inserção do vídeo não listado | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.1` | 05/10/2026 | Padroniza o vídeo em bloco expansível fechado, conforme os demais registros do projeto | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
+| `1.2` | 29/11/2026 | Inclui participantes na seção do vídeo | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Referências
 

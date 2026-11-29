@@ -79,7 +79,7 @@ A Tabela 3 resume a estrutura da sessão.
 
 ## Roteiro da entrevista
 
-A entrevista utilizou abordagem semiestruturada com perguntas abertas e guiadas, elaboradas com base na lista de verificação da disciplina e nos atributos de perfil de usuário propostos por Barbosa e Silva (2010, p. 134–135):
+A entrevista utilizou abordagem semiestruturada com perguntas abertas e guiadas, elaboradas com base na lista de verificação da disciplina e nos atributos de perfil de usuário propostos por Barbosa e Silva (2010, p. 134–135). A Tabela 4 apresenta o roteiro completo:
 
 | # | Item / Bloco | Pergunta do roteiro | Opções / Formato | Atributo investigado (Barbosa e Silva, 2010) |
 | :---: | --- | --- | --- | --- |
@@ -227,6 +227,7 @@ Esta página contou com o auxílio do ChatGPT (OpenAI GPT-4o) na estruturação 
 | `0.3` | 27/09/2026 | Adição de fontes documentais complementares consultadas antes da coleta (Item 20 da lista de verificação de IHC) e correção de erro tipográfico na descrição da participante | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `0.4` | 03/10/2026 | Nomeia a ferramenta de IA nos agradecimentos e na tabela de contribuição | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) |
 | `1.1` | 24/10/2026 | Adiciona nota de transição de escopo da tarefa para a Etapa 4 | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
+| `1.2` | 29/11/2026 | Adiciona chamada textual explícita para a Tabela 4 (D04) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Referências
 

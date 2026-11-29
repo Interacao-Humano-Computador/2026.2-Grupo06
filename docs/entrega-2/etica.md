@@ -13,7 +13,9 @@ A Tabela 1 registra quem atuou neste artefato.
 | [Israel Soares](https://github.com/IsraelSoares-25) | Permissão para gravação de voz e imagem | [Permissão de gravação](etica.md#permissao-para-gravar-voz-ou-imagem) |
 | [Israel Soares](https://github.com/IsraelSoares-25) | Termo de Consentimento Livre e Esclarecido (TCLE) | [TCLE](etica.md#termo-de-consentimento-livre-e-esclarecido-tcle) |
 | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | Registro ético de sua sessão e conferência do TCLE | [Registro dos TCLE](etica.md#termo-de-consentimento-livre-e-esclarecido-tcle) |
+| [Israel Soares](https://github.com/IsraelSoares-25) | Figuras de referência (E2-04), consolidação dos TCLEs P1–P5 (E2-06) e revisão textual | [Aspectos éticos](etica.md#aspectos-eticos-de-pesquisas-envolvendo-pessoas) · [Registro dos TCLE](etica.md#termo-de-consentimento-livre-e-esclarecido-tcle) |
 | Google Gemini | Redação preliminar e formatação Markdown | [Agradecimentos](etica.md#agradecimentos) |
+| Antigravity (Google) | Correções de rastreabilidade, formatação de figuras e consolidação tabular | [Agradecimentos](etica.md#agradecimentos) |
 
 <p class="caption">Tabela 1 — Contribuição neste artefato.</p>
 <p class="source">Fonte: elaboração do autor (2026).</p>
@@ -29,11 +31,29 @@ Além dos princípios fundamentais e do TCLE, a condução de avaliações e col
 * **Privacidade, Confidencialidade e Anonimato**: Os dados brutos pertencem exclusivamente à equipe de pesquisa. Na divulgação dos resultados, os participantes não devem ser identificados — utilizam-se nomes fictícios, códigos ou máscaras.
 * **Permissão de Gravação**: É obrigatório obter autorização prévia e explícita do participante antes de iniciar qualquer gravação de áudio ou vídeo.
 * **Respeito e Conforto do Participante**: O bem-estar físico e psicológico deve ser preservado. Deve-se reforçar ao participante que **é o sistema/produto que está sendo avaliado, e não a pessoa**. Se houver incômodo, estresse ou desconforto visível, a sessão deve ser interrompida imediatamente.
-* **Ética dos Dados Coletados**: Os dados devem ser mantidos íntegros, válidos e confiáveis, protegidos contra distorções ou interpretações inadequadas, e descartados assim que deixarem de ser necessários para o projeto
+* **Ética dos Dados Coletados**: Os dados devem ser mantidos íntegros, válidos e confiáveis, protegidos contra distorções ou interpretações inadequadas, e descartados assim que deixarem de ser necessários para o projeto.
+
+A Figura 1 apresenta o trecho de referência do livro-texto sobre os aspectos éticos de pesquisas envolvendo pessoas (BARBOSA; SILVA, 2010, p. 138).
+
+??? note "Figura 1 — Aspectos éticos em pesquisas envolvendo pessoas"
+
+    <figure markdown="span">
+      ![Página 138 do livro Interação Humano-Computador, apresentando os aspectos éticos de pesquisas envolvendo pessoas em IHC.](../assets/img/entrega-2/referencias/barbosa-etica-p138.png)
+      <figcaption>Figura 1 — Aspectos éticos em pesquisas envolvendo pessoas.</figcaption>
+    </figure>
+    <p class="source">Fonte: BARBOSA; SILVA (2010, p. 138).</p>
 
 ## Os quatro princípios éticos
 
-A Tabela 2 apresenta os quatro princípios que orientam a coleta de dados do grupo.
+A Tabela 2 e a Figura 2 apresentam os quatro princípios que orientam a coleta de dados do grupo (BARBOSA; SILVA, 2010, p. 139).
+
+??? note "Figura 2 — Os quatro princípios éticos de pesquisa"
+
+    <figure markdown="span">
+      ![Página 139 do livro Interação Humano-Computador, detalhando os princípios da autonomia, beneficência, não maleficência e justiça.](../assets/img/entrega-2/referencias/barbosa-principios-eticos-p139.png)
+      <figcaption>Figura 2 — Os quatro princípios éticos de pesquisa.</figcaption>
+    </figure>
+    <p class="source">Fonte: BARBOSA; SILVA (2010, p. 139).</p>
 
 | Princípio | Descrição |
 | --- | --- |
@@ -59,22 +79,25 @@ O **TCLE** é o documento formal que assegura que a participação ocorra de for
 
 * **Conteúdo obrigatório**: Deve informar claramente os **objetivos da pesquisa**, a **duração estimada**, os **procedimentos de coleta**, o **uso pretendido dos dados**, as **garantias de confidencialidade e anonimato**, além de eventuais **riscos ou desconfortos**.
 * **Direito de recusa e desistência**: Garante explicitamente ao participante a liberdade de se recusar a participar ou de retirar seu consentimento e abandonar a sessão a qualquer momento, sem sofrer nenhuma penalidade ou prejuízo.
-* **Formalização e vias**: Deve ser assinado tanto pelo participante (ou seu responsável legal, no caso de menores) quanto pelo pesquisador responsável[6]. Deve ser emitido em **duas vias**: uma permanece com o pesquisador e a outra é entregue ao participante
-* **Modelo Utilizado**: Segue a estruturação do documento que cada entrevistador utilizou nas entrevistas. O [Modelo-tcle-utlizado](../assets/docs/tcle/tcle-modelo.pdf)
+* **Formalização e vias**: Deve ser assinado tanto pelo participante (ou seu responsável legal, no caso de menores) quanto pelo pesquisador responsável (BARBOSA; SILVA, 2010, p. 139). Deve ser emitido em **duas vias**: uma permanece com o pesquisador e a outra é entregue ao participante.
+* **Modelo utilizado**: Segue a estruturação do [modelo de TCLE utilizado](../assets/docs/tcle/tcle-modelo.pdf) pelas equipes nas entrevistas.
 
 A Tabela 3 registra os TCLE aplicados pelo grupo.
 
 | Integrante | Participante | Data | Modo de assinatura | Observações |
 | --- | --- | :---: | --- | --- |
-| Luís Henrique Luna de Arruda | P5 — identidade preservada | 27/09/2026 | Assinatura no TCLE e dois aceites orais registrados no início da gravação | A transcrição comprova autorização para voz e tela, não para imagem facial. O TCLE recebido precisa ter data e escopo conferidos. A gravação bruta não será publicada. |
-| [Israel Soares](https://github.com/IsraelSoares-25) | Identidade preservada | 27/09/2026 | Assinatura via gov digital | Consentimento para participação; o entrevistador relata autorização para voz, tela e imagem. A gravação bruta não será publicada. |
+| [Bruno Ferreira Dornelas](https://github.com/brunnf) | P1 — identidade preservada | 27/09/2026 | Assinatura física em duas vias antes da sessão | Consentimento livre e esclarecido formalizado presencialmente; gravações de áudio e observação autorizadas, sem exposição pública de dados pessoais. |
+| [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | P2 — identidade preservada | 25/09/2026 | Assinatura digital via gov.br ([cópia com nome tarjado](../assets/docs/tcle/tcle-caio-assinado.pdf)) | Sessão realizada por videochamada em 24/09/2026 com aceite prévio de gravação; termo refeito e assinado via gov.br em 25/09/2026 com dados pessoais tarjados. |
+| [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | P3 — identidade preservada | 25/09/2026 | Assinatura prévia ([cópia do TCLE](../assets/docs/tcle/Tcle-heitor-assinado.pdf)) e confirmação verbal na sessão | Autorização confirmada no início da entrevista remota para gravação de áudio e tela com finalidade acadêmica. |
+| [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | P4 — identidade preservada | 27/09/2026 | Assinatura digital via gov.br ([cópia do TCLE](../assets/docs/tcle/tcle-israel-assinado.pdf)) | Consentimento formal para participação e gravação na sessão de 27/09/2026; a gravação bruta não é exposta publicamente fora do recorte acadêmico. |
+| [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | P5 — identidade preservada | 27/09/2026 | Assinatura no TCLE e dois aceites orais registrados no início da gravação | A transcrição comprova autorização para voz e tela, não para imagem facial. O TCLE recebido precisa ter data e escopo conferidos. A gravação bruta não será publicada. |
 
 <p class="caption">Tabela 3 — Registro dos TCLE aplicados.</p>
 <p class="source">Fonte: elaboração do autor (2026).</p>
 
 ## Agradecimentos
 
-Esta página contou com o apoio do Google Gemini na formatação Markdown e na redação preliminar do conteúdo. A revisão do conteúdo e a responsabilidade pelo que está publicado são do autor.
+Esta página contou com o apoio do Google Gemini na formatação Markdown e na redação preliminar do conteúdo, e do Antigravity (Google) na revisão de rastreabilidade, inserção das figuras de referência e consolidação dos registros de TCLE. A revisão do conteúdo e a responsabilidade pelo que está publicado são dos autores.
 
 ## Histórico de versão
 
@@ -85,6 +108,7 @@ Esta página contou com o apoio do Google Gemini na formatação Markdown e na r
 | `0.3` | 27/09/2026 | Atualiza o registro da autorização oral e do conteúdo da gravação segundo o entrevistador | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) |
 | `0.4` | 27/09/2026 | Confere na transcrição o aceite e limita a autorização verbal de P5 a voz e tela | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) |
 | `0.5` | 03/10/2026 | Nomeia a ferramenta de IA nos agradecimentos e na tabela de contribuição | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) |
+| `0.6` | 29/11/2026 | Insere figuras de referência de Barbosa e Silva (E2-04), consolida os TCLEs P1–P5 na Tabela 3 (E2-06) e corrige inconsistências textuais | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Referências
 

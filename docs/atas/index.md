@@ -35,6 +35,7 @@ A Tabela 2 lista as reuniões registradas até o momento.
 | 05 | 13/10/2026 | 22:54 | 23:04 | Autoverificação da Etapa 4 | [Vídeo](ata-05.md#gravacao) | [Ata 05](ata-05.md) |
 | 06 | 03/11/2026 | 23:28 | 23:41 | Autoverificação da Etapa 6 | [Vídeo](ata-06.md#gravacao) | [Ata 06](ata-06.md) |
 | 07 | 15/11/2026 | 21:33 | 21:44 | Autoverificação da Etapa 7 | [Vídeo](ata-07.md#gravacao) | [Ata 07](ata-07.md) |
+| 08 | 27/09/2026 | 20:42 | 20:49 | Autoverificação da Etapa 2 | [Vídeo](ata-08.md#gravacao) | [Ata 08](ata-08.md) |
 
 <p class="caption">Tabela 2 — Índice das atas do Grupo 06.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026).</p>
@@ -59,6 +60,7 @@ A Tabela 2 lista as reuniões registradas até o momento.
 | `1.5` | 26/11/2026 | Inclui a Ata 04, sobre a autoverificação da Etapa 5 | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.6` | 26/11/2026 | Inclui a Ata 05, sobre a autoverificação da Etapa 4 | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.7` | 26/11/2026 | Inclui as atas das autoverificações das Etapas 6 e 7 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) (designado) |
+| `1.8` | 29/11/2026 | Inclui a Ata 08, sobre a autoverificação da Etapa 2 | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Referências
 

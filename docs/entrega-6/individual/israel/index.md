@@ -25,9 +25,9 @@ A Tabela 2 lista os artefatos e sua finalidade.
 
 | Artefato | Finalidade | Situação |
 | --- | --- | --- |
-| [Relato da avaliação do protótipo de papel](relato-prototipo-papel.md) | Registrar a sessão com PAP-VIS01, os resultados por pergunta e o problema PAP-PR01 | Versão 0.2; localizadores de vídeo e perfil a completar |
-| [Planejamento da avaliação de alta fidelidade](planejamento-avaliacao-alta-fidelidade.md) | Definir objetivos, tarefas AF-T1–AF-T5, método enxuto de Steve Krug (3 a 4 participantes, Thinking Aloud, triagem no mesmo dia), ética e agenda | Versão 1.0; alinhado à metodologia lean de Steve Krug |
-| [Planejamento do relato de alta fidelidade](planejamento-relato-alta-fidelidade.md) | Fixar fichas para 3 a 4 participantes, matriz de triagem de problemas de Krug e consolidação | Versão 1.0; padronizado para a amostragem de Krug |
+| [Relato da avaliação do protótipo de papel](relato-prototipo-papel.md) | Registrar a sessão com PAP-VIS01, os resultados por pergunta e o problema PAP-PR01 | Versão 2.1; localizadores de vídeo, perfil e citações completos |
+| [Planejamento da avaliação de alta fidelidade](planejamento-avaliacao-alta-fidelidade.md) | Definir objetivos, tarefas AF-T1–AF-T5, método enxuto de Steve Krug (3 a 4 participantes, Thinking Aloud, triagem no mesmo dia), ética e agenda | Versão 2.0; alinhado à metodologia lean de Steve Krug |
+| [Planejamento do relato de alta fidelidade](planejamento-relato-alta-fidelidade.md) | Fixar fichas para 3 a 4 participantes, matriz de triagem de problemas de Krug e consolidação | Versão 2.0; padronizado para a amostragem de Krug |
 
 - **Papel:** [fotografias das telas e dos cartões usados na sessão](../../../assets/img/entrega-6/israel/TELAS_PAPEL.pdf). Material PP-2.0 desenhado à mão: bases de entrada, formulário e recebimento, mais os cartões móveis.
 
