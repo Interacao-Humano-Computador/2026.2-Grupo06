@@ -10,6 +10,7 @@ A Tabela 1 registra o trabalho neste artefato.
 | --- | --- | --- |
 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | Prepara a estrutura, as fontes e os campos de preenchimento | [Conteúdo](#introducao) |
 | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | Preenche o Item 4 (Tabela 3) relacionando as Etapas 1 a 8 às fases de Mayhew e aos artefatos executados | [Item 4 · Execução do projeto](#item-4-execucao-do-projeto) |
+| [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | Consolida o item 3 e confere a relação entre planejamento e execução do próprio recorte | [Conteúdo](#introducao) |
 | Codex (OpenAI) | Apoio à organização da página e à conferência das fontes | [Agradecimentos](#agradecimentos) |
 | Antigravity e Google Gemini | Apoio ao levantamento dos registros da execução das Etapas 1 a 8 e padronização Markdown | [Agradecimentos](#agradecimentos) |
 
@@ -22,11 +23,21 @@ As fontes desta página são o [cronograma planejado e executado](../entrega-1/c
 
 ## Item 3 · Recursos e cronograma
 
-_Campo de Luís. Resumir equipe, disponibilidade, recursos e organização das sessões. Usar a Tabela 2 para comparar os principais marcos do planejado com o executado e registrar as mudanças relevantes._
+A equipe reuniu cinco integrantes: Bruno Ferreira, Caio Breno, Heitor Pinheiro, Israel Soares e Luís Henrique. Cada pessoa desenvolveu um recorte e participou de atividades coletivas de revisão e apresentação. O [heatmap](../entrega-1/heatmap.md#janela-sugerida-de-reuniao) orientou a janela recorrente de segunda, quarta ou quinta-feira, das 20h às 21h, no Google Meet. Essa janela era uma referência de disponibilidade; as sessões efetivas também ocorreram presencialmente e em outros horários, conforme os relatos.
+
+Os recursos incluíram GitHub e MkDocs para versionamento e publicação, Google Meet e YouTube para sessões e registros, papel e peças móveis para simular a interação e Figma ou HTML/CSS/JavaScript para protótipos navegáveis. O trabalho foi distribuído com responsáveis e revisores no [cronograma](../entrega-1/cronograma.md), e os cuidados de participação e consentimento foram registrados nos [aspectos éticos](../entrega-2/etica.md). A Tabela 2 compara marcos planejados com a execução documentada; datas de publicação não são tratadas como datas de coleta quando estas não foram registradas.
 
 | Atividade ou entrega | Planejado | Realizado | Mudança e evidência |
 | --- | --- | --- | --- |
-| — | — | — | — |
+| Cronograma e heatmap | Consolidação até 05/09/2026 | Versões 1.0 em 05/09/2026 | Disponibilidade e execução inicial registradas no [heatmap](../entrega-1/heatmap.md#historico-de-versao) e no [cronograma](../entrega-1/cronograma.md#historico-de-versao) |
+| Etapa 2 · coleta e modelagem de Luís | Coleta de 13 a 18/09; modelagem até 21/09 | Consolidação dos dados de P5 e dos artefatos em 27/09 | O histórico registra a incorporação da transcrição e a revisão dos modelos; a data de consolidação não substitui a da entrevista. [Cronograma executado](../entrega-1/cronograma.md#cronograma-executado) · [Entrevista](../entrega-2/individual/luis/entrevista-observacao.md) |
+| Etapa 3 · tópicos dos princípios | 04 a 05/10/2026 | Versão 1.0 em 05/10/2026 | Explicação dos oito tópicos, exemplos e referências. [Histórico](../entrega-3/topicos-principios.md#historico-de-versao) |
+| Etapa 4 · planejamento | Entrega em 13/10/2026 | Recorte individual preenchido em 25/10 e complementado em 26/11 | O planejamento de Luís foi documentado retroativamente; não se presume que estava completo na entrega original. [Histórico do recorte](../entrega-4/individual/luis.md#historico-de-versao) |
+| Etapa 5 · relatos e planos de Luís | Entrega em 25/10/2026 | Modelagem e materiais preparatórios em 24/10; relatos das entrevistas em 25/10 | Correções documentais posteriores em 22/11. [Recorte da Etapa 5](../entrega-5/individual/luis/index.md) |
+| Etapa 6 · papel e planos de alta fidelidade | Entrega em 03/11/2026 | Sessão de Luís em 03/11, 20h55–20h59, e publicação dos planos no mesmo dia | Sessão remota com uma pessoa; não houve nova rodada de papel. [Relato](../entrega-6/individual/luis/relato-prototipo-papel.md) |
+| Etapa 7 · alta fidelidade | Entrega em 15/11/2026 | Piloto e sessão de Luís em 12/11; relato em 15/11 | Piloto separado da amostra principal; casos de erro e perda da última vaga ficaram sem teste. [Relato e condições](../entrega-7/individual/luis/relato-alta-fidelidade.md#pessoas-material-e-condicoes) |
+| Etapa 8 · inspeção e correções | Ajustes finais de 25 a 27/11/2026 | Correções documentadas em 26 e 29/11 | Parte das correções se estendeu além do marco planejado. [Histórico de correções](../entrega-8/historico.md) · [Ata 08](../atas/ata-08.md) |
+| Entrega final · contribuição e itens individuais | Contribuições até 27/11; facilidades e IA até 28/11 | Preenchimento de Luís em 30/11/2026 | Consolidação posterior ao prazo interno, no dia previsto para entrega. [Contribuições](contribuicoes.md) · [Itens 13 e 14](facilidades-dificuldades-ia.md#luis) |
 
 <p class="caption">Tabela 2 — Comparação entre planejamento e execução.</p>
 <p class="source">Fonte: cronograma do Grupo 06 (2026).</p>
@@ -63,6 +74,7 @@ A Tabela 4 registra as versões deste artefato.
 | :---: | :---: | --- | --- | --- |
 | `0.1` | 26/11/2026 | Prepara a estrutura, as fontes e os campos de preenchimento | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) |
 | `0.2` | 29/11/2026 | Preenche o Item 4 (Tabela 3) com a execução das Etapas 1 a 8, fases de Mayhew e correções de 29/11/2026 | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `0.3` | 30/11/2026 | Preenche recursos e comparação do planejamento com a execução, incluindo atrasos e limites documentados | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | Revisão por outro integrante pendente |
 
 <p class="caption">Tabela 4 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026).</p>

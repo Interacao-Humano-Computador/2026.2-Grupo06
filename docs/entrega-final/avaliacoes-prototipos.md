@@ -9,6 +9,7 @@ A Tabela 1 registra o trabalho neste artefato.
 | Integrante | Contribuição | Artefato / atividade |
 | --- | --- | --- |
 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | Consolida participantes, equipe, pilotos e evidências das dez avaliações por recorte | [Conteúdo](#avaliacoes-realizadas) |
+| [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | Conferência documental assistida dos totais, pilotos e papéis do item 9 | [Conferência documental](#conferencia-documental) |
 | Codex (OpenAI) | Apoio à organização da página e à conferência das fontes | [Agradecimentos](#agradecimentos) |
 
 <p class="caption">Tabela 1 — Contribuição neste artefato.</p>
@@ -42,6 +43,12 @@ A Tabela 2 reúne as avaliações do protótipo de papel (Etapa 6) e de alta fid
 
 Os relatos registram **7 participações nas avaliações de papel** e **11 nas de alta fidelidade**. Os totais somam as participações por recorte e podem incluir uma mesma pessoa avaliada em recortes ou etapas diferentes. A tabela usa os nomes dos integrantes da equipe e os números da amostra.
 
+## Conferência documental
+
+A conferência de 30/11/2026 comparou as dez linhas da Tabela 2 com os relatos vinculados das Etapas 6 e 7. A soma das avaliações principais é **1 + 1 + 3 + 1 + 1 = 7 participações no papel** e **3 + 2 + 3 + 2 + 1 = 11 na alta fidelidade**. Os pilotos permanecem separados desses totais, e os registros não permitem calcular pessoas únicas entre recortes.
+
+No recorte de Luís, o papel registra uma pessoa em sessão remota em 03/11; a alta fidelidade registra uma pessoa na sessão principal de 12/11 e um piloto separado. Os papéis de Luís (moderação), Israel (observação) e Caio (gravação) correspondem ao relato da alta fidelidade. A conferência é documental, com apoio do Codex; não representa uma nova inspeção dos vídeos nem uma revisão humana independente.
+
 ## Agradecimentos
 
 Codex (OpenAI) apoiou a organização do artefato, incluindo a formatação e a conferência de referências.
@@ -51,6 +58,7 @@ Codex (OpenAI) apoiou a organização do artefato, incluindo a formatação e a 
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `1.0` | 26/11/2026 | Consolida participantes, equipe, pilotos e evidências das dez avaliações por recorte | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
+| `1.1` | 30/11/2026 | Registra a conferência documental dos totais, pilotos e papéis do item 9 | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | Revisão por outro integrante pendente |
 
 ## Referências
 
