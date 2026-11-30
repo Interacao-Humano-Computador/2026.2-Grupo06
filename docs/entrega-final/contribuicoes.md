@@ -8,7 +8,7 @@ A Tabela 1 registra o trabalho nesta página.
 
 | Integrante | Contribuição | Artefato / atividade |
 | --- | --- | --- |
-| [Bruno Ferreira Dornelas](https://github.com/brunnf) | Preenchimento da coluna de Bruno nas Etapas 1 a 8 com base nos históricos, atas e relatos | [Contribuições](#contribuicoes-por-etapa) |
+| [Bruno Ferreira Dornelas](https://github.com/brunnf) | Preenchimento da coluna de Bruno nas Etapas 1 a 8 com base nos históricos, atas e relatos e publicação da planilha consolidada no Google Sheets | [Contribuições](#contribuicoes-por-etapa) · [Planilha](https://docs.google.com/spreadsheets/d/1if-Giqc5rqm7k2vzFP1JBhwlNhe00e2wvnVQj-dhmQc/edit?gid=1318396781#gid=1318396781) |
 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | Preparação da matriz e preenchimento completo da coluna de Caio nas Etapas 1 a 8 com base nos artefatos e históricos do repositório | [Contribuições](#contribuicoes-por-etapa) |
 | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | Preenchimento da coluna de Heitor nas Etapas 1 a 8 com base nos históricos e registros do repositório | [Contribuições](#contribuicoes-por-etapa) |
 | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | Preenchimento da coluna de Israel nas Etapas 1 a 8 com base nos históricos e registros do repositório | [Contribuições](#contribuicoes-por-etapa) |
@@ -21,7 +21,9 @@ A Tabela 1 registra o trabalho nesta página.
 
 ## Introdução
 
-A matriz segue o modelo da [Tabela 1 do plano de ensino](https://docs.google.com/spreadsheets/d/1ffFUf-Bq6wfhiNHA2QBVmuRpzA7DXaKcYr7YtXpczLk/edit?usp=sharing). Cada pessoa preenche somente sua coluna. Registrar o papel e o link, acrescentar linhas se faltar uma atividade e somar os documentos distintos que criou e revisou em cada etapa. As atividades de sessão ou gravação também têm link e entram no total de documentos quando geraram uma página ou um artefato documental.
+A matriz segue o modelo da [Tabela 1 do plano de ensino](https://docs.google.com/spreadsheets/d/1ffFUf-Bq6wfhiNHA2QBVmuRpzA7DXaKcYr7YtXpczLk/edit?usp=sharing) e também está disponível na [planilha consolidada do Grupo 06 no Google Sheets](https://docs.google.com/spreadsheets/d/1if-Giqc5rqm7k2vzFP1JBhwlNhe00e2wvnVQj-dhmQc/edit?gid=1318396781#gid=1318396781), com todos os hiperlinks por etapa [1, 3]. Cada pessoa preenche somente sua coluna. Registrar o papel e o link, acrescentar linhas se faltar uma atividade e somar os documentos distintos que criou e revisou em cada etapa. As atividades de sessão ou gravação também têm link e entram no total de documentos quando geraram uma página ou um artefato documental.
+
+[Abrir planilha de contribuições — Grupo 06 (Google Sheets)](https://docs.google.com/spreadsheets/d/1if-Giqc5rqm7k2vzFP1JBhwlNhe00e2wvnVQj-dhmQc/edit?gid=1318396781#gid=1318396781){ .md-button .md-button--primary }
 
 Para a coluna de Luís, “Criação” conta documentos de autoria ou coautoria inicial/substantiva; “Atualização” identifica contribuição posterior em documento existente e não entra no total de criados. “Revisão” depende de atribuição no histórico. Cada documento é contado uma única vez por etapa em cada total, mesmo quando aparece em várias linhas. Participação em sessão, presença em vídeo e acesso ao protótipo não somam documentos por si sós. “Sem atuação registrada” significa ausência de evidência de contribuição naquele artefato.
 
@@ -246,6 +248,7 @@ A Tabela 10 registra as versões deste artefato.
 | `0.4` | 30/11/2026 | Preenche a coluna de Israel nas Etapas 1 a 8 | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `0.5` | 30/11/2026 | Preenche a coluna de Luís nas Etapas 1 a 8, distingue criação, atualização, revisão e participação e calcula os totais | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `0.6` | 30/11/2026 | Completa os vínculos de artefatos e atualiza os totais nas Tabelas 2 a 9 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `0.7` | 30/11/2026 | Vincula a planilha consolidada de contribuições no Google Sheets | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 
 <p class="caption">Tabela 10 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026).</p>
@@ -254,3 +257,4 @@ A Tabela 10 registra as versões deste artefato.
 
 1. SALES, André Barros de. *Plano de Ensino FIHC 022026 — Turma 01*. FCTE/UnB, 2026. Projeto final e Tabela 1, p. 7.
 2. GRUPO 06. [Cronograma executado](../entrega-1/cronograma.md#cronograma-executado). 2026.
+3. GRUPO 06. [Afinamento de participações — Grupo 06 (Etapas 1 a 8)](https://docs.google.com/spreadsheets/d/1if-Giqc5rqm7k2vzFP1JBhwlNhe00e2wvnVQj-dhmQc/edit?gid=1318396781#gid=1318396781). Planilha no Google Sheets, 2026.

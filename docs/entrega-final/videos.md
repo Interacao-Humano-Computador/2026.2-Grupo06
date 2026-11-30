@@ -9,7 +9,8 @@ A Tabela 1 registra o trabalho neste artefato.
 | Integrante | Contribuição | Artefato / atividade |
 | --- | --- | --- |
 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | Prepara a estrutura, as fontes e os campos de preenchimento | [Introdução](#introducao) |
-| [Bruno Ferreira Dornelas](https://github.com/brunnf) | Consolida todas as gravações de reuniões, verificações (V1 e V2) e apresentações das Etapas 1 a 8 com links e participação por integrante | [Item 10](#item-10-verificacoes-reunioes-e-apresentacoes) · [Item 12](#item-12-apresentacoes-por-etapa) |
+| [Bruno Ferreira Dornelas](https://github.com/brunnf) | Consolida todas as gravações de reuniões, verificações (V1 e V2) e apresentações das Etapas 1 a 8 e da entrega final, com links e participação por integrante | [Item 10](#item-10-verificacoes-reunioes-e-apresentacoes) · [Item 12](#item-12-apresentacoes-por-etapa) · [Apresentação final](#apresentacao-final) |
+| [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | Atualiza o link corrigido da gravação da inspeção externa V2 do Grupo 07 (+1) | [Item 10](#item-10-verificacoes-reunioes-e-apresentacoes) · [Item 12](#item-12-apresentacoes-por-etapa) |
 | Codex (OpenAI) | Apoio à organização da página e à conferência das fontes | [Agradecimentos](#agradecimentos) |
 | Antigravity (Google DeepMind) e Google Gemini | Apoio ao levantamento cruzado das atas, fichas de verificação e apresentações e à padronização das tabelas | [Agradecimentos](#agradecimentos) |
 
@@ -18,7 +19,7 @@ A Tabela 1 registra o trabalho neste artefato.
 
 ## Introdução
 
-Esta página atende aos **Itens 10 e 12** do roteiro do projeto final no plano de ensino [1, 2], reunindo os registros audiovisuais de **reuniões**, **verificações (V1 e V2)** e **apresentações** produzidos pelo Grupo 06 da Etapa 1 à Etapa 8, a partir das [atas](../atas/index.md), do [índice de apresentações](../apresentacoes/index.md), das [fichas de verificação V1](../verificacao/index.md) e das [sessões gravadas da Etapa 8](../entrega-8/inspecao.md#video-e-roteiro). As gravações das avaliações de protótipos com usuários estão inventariadas separadamente no [Item 9 · Avaliações dos protótipos](avaliacoes-prototipos.md) e nas respectivas páginas de evidências.
+Esta página atende aos **Itens 10 e 12** do roteiro do projeto final no plano de ensino [1, 2], reunindo os registros audiovisuais de **reuniões**, **verificações (V1 e V2)** e **apresentações** produzidos pelo Grupo 06 da Etapa 1 à entrega final, a partir das [atas](../atas/index.md), do [índice de apresentações](../apresentacoes/index.md), das [fichas de verificação V1](../verificacao/index.md) e das [sessões gravadas da Etapa 8](../entrega-8/inspecao.md#video-e-roteiro). As gravações das avaliações de protótipos com usuários estão inventariadas separadamente no [Item 9 · Avaliações dos protótipos](avaliacoes-prototipos.md) e nas respectivas páginas de evidências.
 
 ## Item 10 · Verificações, reuniões e apresentações
 
@@ -75,6 +76,7 @@ Nas Etapas 2, 4, 5, 6 e 7, as [Atas 08](../atas/ata-08.md), [05](../atas/ata-05.
 | 8 | Verificação / Apresentação | [Autoinspeção V2 da Etapa 7 — Grupo 06](https://youtu.be/g-zICSAWz3A) ([histórico](../entrega-8/grupo-06/historico-etapa-7.md#recorte-e-versoes-reinspecionadas)) | Sim | Sim | Sim | Sim | Sim |
 | 8 | Verificação / Apresentação | [Inspeção externa V2 do Grupo 05 (−1) — Etapas 2, 4 e 6](https://youtu.be/CuolulKrRGE) ([índice](../entrega-8/grupo-05/index.md#gravacao-da-inspecao)) | Sim | Sim | — | Sim | Sim |
 | 8 | Verificação / Apresentação | [Inspeção externa V2 do Grupo 07 (+1) — Etapas 1, 3, 5 e 7](https://youtu.be/uDwO6SFsYpg) ([índice](../entrega-8/grupo-07/index.md#gravacao-da-inspecao)) | Sim | Sim | Sim | Sim | Sim |
+| Final | Apresentação | [Vídeo da entrega final do trabalho de IHC 2026.2 — Senado Federal](https://youtu.be/f0cfDFHXy5o) ([seção](#apresentacao-final)) | Sim | Sim | Sim | Sim | Sim |
 
 </div>
 
@@ -83,7 +85,7 @@ Nas Etapas 2, 4, 5, 6 e 7, as [Atas 08](../atas/ata-08.md), [05](../atas/ata-05.
 
 ## Item 12 · Apresentações por etapa
 
-A Tabela 3 lista todos os vídeos de apresentação das Etapas 1 a 8, repetindo a etapa em uma linha própria sempre que houve gravações individuais (Etapas 5 a 7) ou por sessão de inspeção (Etapa 8).
+A Tabela 3 lista todos os vídeos de apresentação das Etapas 1 a 8 e da entrega final, repetindo a etapa em uma linha própria sempre que houve gravações individuais (Etapas 5 a 7) ou por sessão de inspeção (Etapa 8).
 
 | Etapa | Apresentação e link | Integrantes que participaram |
 | :---: | --- | --- |
@@ -115,13 +117,32 @@ A Tabela 3 lista todos os vídeos de apresentação das Etapas 1 a 8, repetindo 
 | 8 | [Inspeção V2 da Etapa 7 — Grupo 06](https://youtu.be/g-zICSAWz3A) ([página](../apresentacoes/etapa-08.md#etapa-7)) | Bruno Ferreira Dornelas, Caio Breno de Souza Bezerra, Heitor Pinheiro Gonçalves das Chagas, Israel Soares de Paiva e Luís Henrique Arruda Luna |
 | 8 | [Inspeção externa V2 do Grupo 05 (−1) — Etapas 2, 4 e 6](https://youtu.be/CuolulKrRGE) ([página](../apresentacoes/etapa-08.md#grupo-05)) | Bruno Ferreira Dornelas, Caio Breno de Souza Bezerra, Israel Soares de Paiva e Luís Henrique Arruda Luna |
 | 8 | [Inspeção externa V2 do Grupo 07 (+1) — Etapas 1, 3, 5 e 7](https://youtu.be/uDwO6SFsYpg) ([página](../apresentacoes/etapa-08.md#grupo-07)) | Bruno Ferreira Dornelas, Caio Breno de Souza Bezerra, Heitor Pinheiro Gonçalves das Chagas, Israel Soares de Paiva e Luís Henrique Arruda Luna |
+| Final | [Vídeo da entrega final do trabalho de IHC 2026.2 — Senado Federal](https://youtu.be/f0cfDFHXy5o) ([seção](#apresentacao-final)) | Bruno Ferreira Dornelas, Caio Breno de Souza Bezerra, Heitor Pinheiro Gonçalves das Chagas, Israel Soares de Paiva e Luís Henrique Arruda Luna |
 
 <p class="caption">Tabela 3 — Vídeos das apresentações e integrantes que gravaram.</p>
 <p class="source">Fonte: índice e páginas de apresentações do Grupo 06 (2026).</p>
 
 ## Apresentação final
 
-A gravação da apresentação final do projeto (20 a 30 minutos, na categoria **não listado** do YouTube, prevista para **30/11/2026**) será incorporada e vinculada nesta seção após a edição final.
+- Título: **Vídeo da entrega final do trabalho de IHC 2026.2 — Senado Federal**
+- Categoria no YouTube: **não listado**
+- Link direto: [https://youtu.be/f0cfDFHXy5o](https://youtu.be/f0cfDFHXy5o)
+- Data de publicação: 30/11/2026
+- Participantes: Bruno Ferreira Dornelas, Caio Breno de Souza Bezerra, Heitor Pinheiro Gonçalves das Chagas, Israel Soares de Paiva e Luís Henrique Arruda Luna
+
+??? note "Vídeo — Apresentação final do projeto (Grupo 06)"
+
+    <div style="position: relative; width: 100%; padding-bottom: 56.25%; margin: 1.5rem 0; height: 0; overflow: hidden; border-radius: 0.8rem; box-shadow: 0 8px 24px rgba(10, 35, 66, 0.12);">
+      <iframe
+        loading="lazy"
+        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+        src="https://www.youtube-nocookie.com/embed/f0cfDFHXy5o"
+        title="Vídeo da entrega final do trabalho de IHC 2026.2 - Senado Federal"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+      </iframe>
+    </div>
 
 ## Agradecimentos
 
@@ -135,6 +156,8 @@ A Tabela 4 registra as versões deste artefato.
 | :---: | :---: | --- | --- | --- |
 | `0.1` | 26/11/2026 | Estrutura inicial e fontes de preenchimento | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.0` | 29/11/2026 | Preenche as Tabelas 2 e 3 dos itens 10 e 12 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
+| `1.1` | 30/11/2026 | Atualiza o link da inspeção externa V2 do Grupo 07 (+1) | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `1.2` | 30/11/2026 | Inclui o vídeo e o player da apresentação final | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 
 <p class="caption">Tabela 4 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026).</p>

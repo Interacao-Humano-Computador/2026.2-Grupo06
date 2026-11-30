@@ -9,6 +9,7 @@ A Tabela 1 registra o trabalho neste artefato.
 | Integrante | Contribuição | Artefato / atividade |
 | --- | --- | --- |
 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | Organiza o menu e o checklist de preenchimento da entrega final | [Conteúdo](#introducao) |
+| [Bruno Ferreira Dornelas](https://github.com/brunnf) | Inclui os links diretos da apresentação final e da planilha consolidada de contribuições | [Introdução](#introducao) · [Checklist](#checklist-do-plano-de-ensino) |
 | Codex (OpenAI) | Apoio à organização da página e à conferência das fontes | [Agradecimentos](#agradecimentos) |
 
 <p class="caption">Tabela 1 — Contribuição neste artefato.</p>
@@ -18,7 +19,10 @@ A Tabela 1 registra o trabalho neste artefato.
 
 O Grupo 06 investigou a usabilidade do Portal do Senado Federal e propôs melhorias em cinco percursos de participação e acesso a serviços. A entrega final reúne a síntese do projeto, as evidências e as tabelas solicitadas no plano de ensino.
 
-A entrega da apresentação está prevista para **30/11/2026**, com vídeo de **20 a 30 minutos**. O [cronograma do projeto](../entrega-1/cronograma.md#projeto-final) reúne os marcos de revisão, gravação e edição.
+A gravação da [apresentação final no YouTube](https://youtu.be/f0cfDFHXy5o) (categoria **não listado**, publicada em **30/11/2026**) também está incorporada em [Itens 10 e 12 · Vídeos](videos.md#apresentacao-final), e a matriz consolidada de participações está disponível no [Google Sheets](https://docs.google.com/spreadsheets/d/1if-Giqc5rqm7k2vzFP1JBhwlNhe00e2wvnVQj-dhmQc/edit?gid=1318396781#gid=1318396781). O [cronograma do projeto](../entrega-1/cronograma.md#projeto-final) reúne os marcos de revisão, gravação e edição.
+
+[Assistir à apresentação final (YouTube)](https://youtu.be/f0cfDFHXy5o){ .md-button .md-button--primary }
+[Planilha de contribuições (Google Sheets)](https://docs.google.com/spreadsheets/d/1if-Giqc5rqm7k2vzFP1JBhwlNhe00e2wvnVQj-dhmQc/edit?gid=1318396781#gid=1318396781){ .md-button }
 
 ## Checklist do plano de ensino
 
@@ -32,7 +36,7 @@ A Tabela 2 indica a página em que cada responsável preenche seus itens. Nos it
 | 5 | [Resultados alcançados](resultados.md) | Heitor | Bruno |
 | 6 e 11 | [Ferramentas](ferramentas.md) | Heitor | Bruno |
 | 7 | [Técnicas](tecnicas.md) | Israel | Heitor |
-| 8 | [Contribuições por integrante](contribuicoes.md) | Cada pessoa na própria coluna | — |
+| 8 | [Contribuições por integrante](contribuicoes.md) ([Google Sheets](https://docs.google.com/spreadsheets/d/1if-Giqc5rqm7k2vzFP1JBhwlNhe00e2wvnVQj-dhmQc/edit?gid=1318396781#gid=1318396781)) | Cada pessoa na própria coluna | — |
 | 9 | [Avaliações dos protótipos](avaliacoes-prototipos.md) | Caio | Luís |
 | 10 e 12 | [Vídeos](videos.md) | Bruno | Caio |
 | 13 e 14 | [Facilidades, dificuldades e IA](facilidades-dificuldades-ia.md) | Cada pessoa no próprio espaço | — |
@@ -59,6 +63,7 @@ A Tabela 3 registra as versões deste artefato.
 | :---: | :---: | --- | --- | --- |
 | `0.1` | 26/11/2026 | Organiza o menu e o checklist de preenchimento da entrega final | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `0.2` | 30/11/2026 | Atualiza revisores na Tabela 2 e padroniza legenda e fonte do histórico de versão | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `0.3` | 30/11/2026 | Inclui os links da apresentação final e da planilha de contribuições | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 
 <p class="caption">Tabela 3 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026).</p>

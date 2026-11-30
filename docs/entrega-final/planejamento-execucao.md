@@ -74,7 +74,7 @@ A Tabela 4 registra as versões deste artefato.
 | :---: | :---: | --- | --- | --- |
 | `0.1` | 26/11/2026 | Prepara a estrutura, as fontes e os campos de preenchimento | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) |
 | `0.2` | 29/11/2026 | Preenche o Item 4 (Tabela 3) com a execução das Etapas 1 a 8, fases de Mayhew e correções de 29/11/2026 | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
-| `0.3` | 30/11/2026 | Preenche recursos e comparação do planejamento com a execução, incluindo atrasos e limites documentados | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | Revisão por outro integrante pendente |
+| `0.3` | 30/11/2026 | Preenche recursos e comparação do planejamento com a execução, incluindo atrasos e limites documentados | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) |
 
 <p class="caption">Tabela 4 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026).</p>
