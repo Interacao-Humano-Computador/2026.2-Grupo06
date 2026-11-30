@@ -42,7 +42,7 @@ A sessão de inspeção dos artefatos do Grupo 07 (+1, PCI Concursos — Etapas 
       <iframe
         loading="lazy"
         style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
-        src="https://www.youtube-nocookie.com/embed/dd04ibyhJ_o"
+        src="https://www.youtube-nocookie.com/embed/uDwO6SFsYpg"
         title="Inspeção dos artefatos do Grupo 07"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
@@ -50,7 +50,7 @@ A sessão de inspeção dos artefatos do Grupo 07 (+1, PCI Concursos — Etapas 
       </iframe>
     </div>
 
-    Link direto no YouTube (não listado): [https://youtu.be/dd04ibyhJ_o](https://youtu.be/dd04ibyhJ_o)
+    Link direto no YouTube (não listado): [https://youtu.be/uDwO6SFsYpg](https://youtu.be/uDwO6SFsYpg)
 
 ## Etapa 1
 

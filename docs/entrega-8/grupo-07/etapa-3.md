@@ -34,7 +34,7 @@
       <iframe
         loading="lazy"
         style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
-        src="https://www.youtube-nocookie.com/embed/dd04ibyhJ_o"
+        src="https://www.youtube-nocookie.com/embed/uDwO6SFsYpg"
         title="Inspeção dos artefatos do Grupo 07: Etapas 1, 3, 5 e 7"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
@@ -42,7 +42,7 @@
       </iframe>
     </div>
 
-    Link direto no YouTube (não listado): [https://youtu.be/dd04ibyhJ_o](https://youtu.be/dd04ibyhJ_o)
+    Link direto no YouTube (não listado): [https://youtu.be/uDwO6SFsYpg](https://youtu.be/uDwO6SFsYpg)
 
 A Tabela 2 relaciona os quatro artefatos principais da Etapa 3 do Grupo 07 e os registros transversais reinspecionados em **23/11/2026**, com suas respectivas versões exatas.
 
