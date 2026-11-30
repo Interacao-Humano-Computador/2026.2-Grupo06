@@ -198,7 +198,7 @@ O Codex (OpenAI) apoiou a atualização da página inicial para a abertura da Et
 | `1.6` | 19/10/2026 | Atualiza datas e acessos para a Etapa 5, mantendo os planejamentos individuais | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.7` | 03/11/2026 | Atualização da página inicial e dos acessos à Etapa 6 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.8` | 11/11/2026 | Abre a Etapa 7, com datas e acesso aos resultados da alta fidelidade | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
-| `1.9` | 26/11/2026 | Integra o acesso à entrega final e atualiza os marcos na página inicial | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) (designado) |
+| `1.9` | 26/11/2026 | Integra o acesso à entrega final e atualiza os marcos na página inicial | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Bibliografia
 

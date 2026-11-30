@@ -59,7 +59,7 @@ O trabalho baseia-se na fundamentação metodológica de Barbosa e Silva (2010) 
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `1.0` | 12/11/2026 | Estruturação inicial do índice individual da Etapa 7 | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
-| `1.1` | 26/11/2026 | Atualiza a síntese da avaliação conforme os registros das duas sessões | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) (designado) |
+| `1.1` | 26/11/2026 | Atualiza a síntese da avaliação conforme os registros das duas sessões | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) |
 
 ## Referências
 

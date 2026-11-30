@@ -302,8 +302,8 @@ A Tabela 15 registra o histórico deste artefato.
 | :---: | :---: | --- | --- | --- |
 | `1.0` | 15/11/2026 | Estruturação completa do relato da avaliação de alta fidelidade de Heitor conforme planejamento da Etapa 6 | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.1` | 15/11/2026 | Preenchimento integral dos resultados a partir da análise dos três vídeos (`AF-H01` a `AF-H03`), explicitando lacunas reais (`AF-T3`, `M6`, piloto e perfis não coletados) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
-| `2.0` | 26/11/2026 | Corrige o denominador de AF-T3 e distingue tarefa não aplicada de resultado negativo (E7-07) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) (designado) |
-| `2.1` | 26/11/2026 | Confere localizadores da terceira sessão, recalcula intervalos e distingue ações observadas de sugestões da entrevista (E7-06 a E7-08) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) (designado) |
+| `2.0` | 26/11/2026 | Corrige o denominador de AF-T3 e distingue tarefa não aplicada de resultado negativo (E7-07) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) |
+| `2.1` | 26/11/2026 | Confere localizadores da terceira sessão, recalcula intervalos e distingue ações observadas de sugestões da entrevista (E7-06 a E7-08) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) |
 
 <p class="caption">Tabela 15 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração para o Grupo 06 (2026).</p>

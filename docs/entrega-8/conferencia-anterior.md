@@ -578,7 +578,7 @@ Nos índices públicos conferidos dos Grupos 05 e 07, não foi localizada ficha 
 
 ## Histórico de versão
 
-| Versão | Data | Descrição | Autor(es) | Revisor designado |
+| Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `1.0` | 19/11/2026 | Cotejo das quatro fichas V1 com a evidência atual. | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) |
 | `1.1` | 19/11/2026 | Identifica a V1 e aponta para as fichas V2 por etapa. | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) |

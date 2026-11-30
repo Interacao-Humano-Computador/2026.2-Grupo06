@@ -67,7 +67,7 @@ A sessão foi presencial, com o participante usando o dispositivo e o navegador 
 
 ## Cuidados éticos
 
-- O TCLE é apresentado antes da sessão, e o participante e o entrevistador ficam cada um com uma via assinada (BARBOSA; SILVA, 2010, p. 141).
+- O [TCLE assinado](../../../assets/docs/tcle/tcle-bruno-etapa2-assinado.pdf) é apresentado antes da sessão, e o participante e o entrevistador ficam cada um com uma via assinada (BARBOSA; SILVA, 2010, p. 141).
 - A permissão para gravar é pedida **antes** de a gravação começar (BARBOSA; SILVA, 2010, p. 140).
 - O TCLE descreve a gravação em vídeo, a publicação como não listado no YouTube e nesta página, e o risco de a voz ser reconhecida, e dá ao participante a opção de recusar a publicação.
 - Nenhuma informação interna ou sigilosa do trabalho do participante é coletada.
@@ -288,6 +288,7 @@ Esta página contou com o apoio do ChatGPT (OpenAI GPT-4o) na estruturação, na
 | `1.2` | 27/09/2026 | Inclusão da gravação no YouTube e revisão do participante | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.3` | 03/10/2026 | Identificação da ferramenta de IA nos agradecimentos | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) |
 | `1.4` | 05/10/2026 | Confirmação complementar do status socioeconômico de P1 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
+| `1.5` | 30/11/2026 | Vincula o TCLE assinado da sessão de 27/09/2026 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 
 ## Referências
 

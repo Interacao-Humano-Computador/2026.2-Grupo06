@@ -161,7 +161,7 @@ A Tabela 8 documenta a evolução deste artefato.
 | :---: | :---: | --- | --- | --- |
 | `0.1` | 03/11/2026 | Estruturação inicial do planejamento de relato da alta fidelidade | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.0` | 11/11/2026 | Atualização metodológica: ampliação da amostragem para 3 a 4 participantes (metodologia Steve Krug), fichas de coleta multiusuário, matriz de triagem de problemas no mesmo dia e interligação de rastreabilidade | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
-| `2.0` | 26/11/2026 | Restaura a declaração nominal de IA e distingue a amostra planejada das sessões efetivas (D11 e E6-15) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) (designado) |
+| `2.0` | 26/11/2026 | Restaura a declaração nominal de IA e distingue a amostra planejada das sessões efetivas (D11 e E6-15) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) |
 
 <p class="caption">Tabela 8 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração do autor (2026).</p>

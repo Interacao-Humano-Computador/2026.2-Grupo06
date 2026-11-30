@@ -71,7 +71,7 @@ Cada segmento conta as respostas com pendência no bloco, somadas as duas fichas
 
 ## Histórico de versão
 
-| Versão | Data | Descrição | Autor(es) | Revisor designado |
+| Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `1.0` | 23/11/2026 | Consolidação das respostas e gráficos da Etapa 3. | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 

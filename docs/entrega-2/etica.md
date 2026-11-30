@@ -14,6 +14,7 @@ A Tabela 1 registra quem atuou neste artefato.
 | [Israel Soares](https://github.com/IsraelSoares-25) | Termo de Consentimento Livre e Esclarecido (TCLE) | [TCLE](etica.md#termo-de-consentimento-livre-e-esclarecido-tcle) |
 | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | Registro ético de sua sessão e conferência do TCLE | [Registro dos TCLE](etica.md#termo-de-consentimento-livre-e-esclarecido-tcle) |
 | [Israel Soares](https://github.com/IsraelSoares-25) | Figuras de referência (E2-04), consolidação dos TCLEs P1–P5 (E2-06) e revisão textual | [Aspectos éticos](etica.md#aspectos-eticos-de-pesquisas-envolvendo-pessoas) · [Registro dos TCLE](etica.md#termo-de-consentimento-livre-e-esclarecido-tcle) |
+| [Bruno Ferreira Dornelas](https://github.com/brunnf) | Inclusão do TCLE assinado de P1 e revisão do artefato | [Registro dos TCLE](etica.md#termo-de-consentimento-livre-e-esclarecido-tcle) |
 | Google Gemini | Redação preliminar e formatação Markdown | [Agradecimentos](etica.md#agradecimentos) |
 | Antigravity (Google) | Correções de rastreabilidade, formatação de figuras e consolidação tabular | [Agradecimentos](etica.md#agradecimentos) |
 
@@ -86,7 +87,7 @@ A Tabela 3 registra os TCLE aplicados pelo grupo.
 
 | Integrante | Participante | Data | Modo de assinatura | Observações |
 | --- | --- | :---: | --- | --- |
-| [Bruno Ferreira Dornelas](https://github.com/brunnf) | P1 — identidade preservada | 27/09/2026 | Assinatura física em duas vias antes da sessão | Consentimento livre e esclarecido formalizado presencialmente; gravações de áudio e observação autorizadas, sem exposição pública de dados pessoais. |
+| [Bruno Ferreira Dornelas](https://github.com/brunnf) | P1 — identidade preservada | 27/09/2026 | Assinatura física em duas vias antes da sessão ([cópia tarjada](../assets/docs/tcle/tcle-bruno-etapa2-assinado.pdf)) | Consentimento livre e esclarecido formalizado presencialmente; gravações de áudio, vídeo e publicação não listada autorizadas. |
 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | P2 — identidade preservada | 25/09/2026 | Assinatura digital via gov.br ([cópia com nome tarjado](../assets/docs/tcle/tcle-caio-assinado.pdf)) | Sessão realizada por videochamada em 24/09/2026 com aceite prévio de gravação; termo refeito e assinado via gov.br em 25/09/2026 com dados pessoais tarjados. |
 | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | P3 — identidade preservada | 25/09/2026 | Assinatura prévia ([cópia do TCLE](../assets/docs/tcle/Tcle-heitor-assinado.pdf)) e confirmação verbal na sessão | Autorização confirmada no início da entrevista remota para gravação de áudio e tela com finalidade acadêmica. |
 | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | P4 — identidade preservada | 27/09/2026 | Assinatura digital via gov.br ([cópia do TCLE](../assets/docs/tcle/tcle-israel-assinado.pdf)) | Consentimento formal para participação e gravação na sessão de 27/09/2026; a gravação bruta não é exposta publicamente fora do recorte acadêmico. |
@@ -109,6 +110,7 @@ Esta página contou com o apoio do Google Gemini na formatação Markdown e na r
 | `0.4` | 27/09/2026 | Confere na transcrição o aceite e limita a autorização verbal de P5 a voz e tela | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) |
 | `0.5` | 03/10/2026 | Nomeia a ferramenta de IA nos agradecimentos e na tabela de contribuição | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) |
 | `0.6` | 29/11/2026 | Insere figuras de referência de Barbosa e Silva (E2-04), consolida os TCLEs P1–P5 na Tabela 3 (E2-06) e corrige inconsistências textuais | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `0.7` | 30/11/2026 | Vincula o TCLE assinado de P1 na Tabela 3 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) |
 
 ## Referências
 

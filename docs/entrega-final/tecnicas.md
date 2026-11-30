@@ -39,7 +39,7 @@ Codex (OpenAI) apoiou a organização do artefato, incluindo a formatação e a 
 
 ## Histórico de versão
 
-| Versão | Data | Descrição | Autor(es) | Revisor designado |
+| Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `0.1` | 26/11/2026 | Prepara a estrutura, as fontes e os campos de preenchimento | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) |
 

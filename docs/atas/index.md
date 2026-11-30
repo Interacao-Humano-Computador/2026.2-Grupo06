@@ -59,7 +59,7 @@ A Tabela 2 lista as reuniões registradas até o momento.
 | `1.4` | 25/11/2026 | Atualiza horários verificados da Ata 02 no índice | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.5` | 26/11/2026 | Inclui a Ata 04, sobre a autoverificação da Etapa 5 | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.6` | 26/11/2026 | Inclui a Ata 05, sobre a autoverificação da Etapa 4 | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
-| `1.7` | 26/11/2026 | Inclui as atas das autoverificações das Etapas 6 e 7 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) (designado) |
+| `1.7` | 26/11/2026 | Inclui as atas das autoverificações das Etapas 6 e 7 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.8` | 29/11/2026 | Inclui a Ata 08, sobre a autoverificação da Etapa 2 | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Referências

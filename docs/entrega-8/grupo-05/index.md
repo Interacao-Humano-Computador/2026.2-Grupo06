@@ -69,7 +69,7 @@ A sessão de inspeção dos artefatos do Grupo 05 (−1, SEMOB-DF — Etapas 2, 
 
 ## Histórico de versão
 
-| Versão | Data | Descrição | Autor(es) | Revisor designado |
+| Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `1.0` | 19/11/2026 | Organização do acesso às fichas V1 e V2 da Etapa 6 do Grupo 05. | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) |
 | `1.1` | 21/11/2026 | Inclui acesso às fichas V1 e V2 da Etapa 2 do Grupo 05. | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |

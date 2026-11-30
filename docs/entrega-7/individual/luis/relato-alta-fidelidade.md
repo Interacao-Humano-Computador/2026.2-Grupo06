@@ -214,8 +214,8 @@ Codex (OpenAI) apoiou a localização do trecho de consentimento e conferência 
 | :---: | :---: | --- | --- | --- |
 | `1.0` | 15/11/2026 | Consolidação da sessão, resultados e decisões de reprojeto | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.1` | 15/11/2026 | Registro da nota geral 5/5 e seção de acesso ao protótipo | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
-| `1.2` | 26/11/2026 | Localiza a autorização de disponibilização e identifica a referência da AF-1.0 e o limite do histórico do Figma (E7-11 e E7-12) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) (designado) |
-| `1.3` | 26/11/2026 | Relaciona o nó do Figma às telas gravadas e identifica a revisão que falta confirmar (E7-12) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) (designado) |
+| `1.2` | 26/11/2026 | Localiza a autorização de disponibilização e identifica a referência da AF-1.0 e o limite do histórico do Figma (E7-11 e E7-12) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
+| `1.3` | 26/11/2026 | Relaciona o nó do Figma às telas gravadas e identifica a revisão que falta confirmar (E7-12) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
 
 ## Referências
 

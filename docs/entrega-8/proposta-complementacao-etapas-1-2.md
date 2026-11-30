@@ -626,7 +626,7 @@ O Antigravity e o Google Gemini apoiaram a comparação sistemática dos 136 cri
 
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
-| `1.0` | 21/11/2026 | Elaboração da proposta de complementação das listas de verificação V2 das Etapas 1 e 2 a partir das oito listas consolidadas (136 critérios). | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | A definir |
+| `1.0` | 21/11/2026 | Elaboração da proposta de complementação das listas de verificação V2 das Etapas 1 e 2 a partir das oito listas consolidadas (136 critérios). | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Referências
 

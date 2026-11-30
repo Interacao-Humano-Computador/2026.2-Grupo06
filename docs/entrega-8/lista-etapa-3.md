@@ -537,7 +537,7 @@ A Lista de Verificação V2 da Etapa 3 preserva integralmente os 11 critérios g
 
 ## Histórico de versão
 
-| Versão | Data | Descrição | Autor(es) | Revisor designado |
+| Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `2.0` | 19/11/2026 | Criação da lista de verificação expandida V2 da Etapa 3 no padrão da Etapa 8, com correspondência explícita à V1 e recortes bibliográficos. | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `2.1` | 23/11/2026 | Vincula a ficha do Grupo 07 (+1) e os resultados da Etapa 3 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) |

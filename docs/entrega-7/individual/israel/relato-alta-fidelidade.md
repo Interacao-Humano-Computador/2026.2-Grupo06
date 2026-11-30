@@ -184,8 +184,8 @@ O relato apoia-se na fundamentação metodológica de Barbosa e Silva (2010) e S
 | :---: | :---: | --- | --- | --- |
 | `1.0` | 12/11/2026 | Consolidação dos resultados da avaliação da alta fidelidade, triagem de Krug e decisões de reprojeto | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.1` | 15/11/2026 | Vinculação direta dos registros audiovisuais do YouTube (IHC Prot 1 e IHC Prot 2) e refinamento dos localizadores por tarefa | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
-| `2.0` | 26/11/2026 | Confere modalidade, localizadores, denominadores, opinião e diferenças entre o plano e as sessões realizadas (E7-07, E7-11 e E7-15) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) (designado) |
-| `2.1` | 26/11/2026 | Recupera a data do piloto e o intervalo indicado no primeiro relato da coleta (D06) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) (designado) |
+| `2.0` | 26/11/2026 | Confere modalidade, localizadores, denominadores, opinião e diferenças entre o plano e as sessões realizadas (E7-07, E7-11 e E7-15) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) |
+| `2.1` | 26/11/2026 | Recupera a data do piloto e o intervalo indicado no primeiro relato da coleta (D06) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) |
 
 ## Referências
 

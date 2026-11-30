@@ -210,8 +210,8 @@ A Tabela 10 registra as versões deste artefato.
 | :---: | :---: | --- | --- | --- |
 | `0.1` | 03/11/2026 | Elaboração do relato e documentação do protótipo de papel do Agendamento de Visita | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `0.2` | 03/11/2026 | Inclusão do vídeo, dos resultados da sessão e do problema PAP-PR01 | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
-| `2.0` | 26/11/2026 | Registra horários, papéis observáveis, localizadores e cobertura das tarefas e da rodada de papel (E6-02 a E6-04) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) (designado) |
-| `2.1` | 26/11/2026 | Descreve autonomia e apoio observados na sessão de PAP-VIS01 com localizadores (E6-02) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) (designado) |
+| `2.0` | 26/11/2026 | Registra horários, papéis observáveis, localizadores e cobertura das tarefas e da rodada de papel (E6-02 a E6-04) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) |
+| `2.1` | 26/11/2026 | Descreve autonomia e apoio observados na sessão de PAP-VIS01 com localizadores (E6-02) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) |
 
 <p class="caption">Tabela 10 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração para o Grupo 06 (2026).</p>

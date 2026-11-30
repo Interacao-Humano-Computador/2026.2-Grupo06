@@ -287,9 +287,9 @@ A Tabela 10 registra o histórico deste artefato.
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `0.1` | 03/11/2026 | Estruturação formal do relato do protótipo de papel com 11 seções, fichas de tarefas, matriz de problemas e limitações | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
-| `0.2` | 26/11/2026 | Relaciona os ajustes entre sessões à recorrência e ao reteste disponível (E6-04) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) (designado) |
-| `0.3` | 26/11/2026 | Registra o horário confirmado das publicações e a lacuna das datas de realização das sessões (D06) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) (designado) |
-| `0.4` | 26/11/2026 | Individualiza os horários de publicação de PP-H01 a PP-H03 e documenta o limite da data de coleta (D06) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) (designado) |
+| `0.2` | 26/11/2026 | Relaciona os ajustes entre sessões à recorrência e ao reteste disponível (E6-04) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `0.3` | 26/11/2026 | Registra o horário confirmado das publicações e a lacuna das datas de realização das sessões (D06) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) |
+| `0.4` | 26/11/2026 | Individualiza os horários de publicação de PP-H01 a PP-H03 e documenta o limite da data de coleta (D06) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) |
 
 <p class="caption">Tabela 10 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração para o Grupo 06 (2026).</p>

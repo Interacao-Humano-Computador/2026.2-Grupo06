@@ -203,7 +203,7 @@ A Tabela 7 registra as versões do artefato.
 | `1.3` | 25/11/2026 | Vincula os resultados da Etapa 5 e a conferência item a item da ficha V1. | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
 | `1.4` | 25/11/2026 | Explicita artefatos, versões e vídeo recolhível. | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
 | `1.5` | 26/11/2026 | Registra a reinspeção das correções de D02, D06, D07, E5-09, E5-11, E5-13, E5-14, E5-18 e E5-20. | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
-| `1.6` | 26/11/2026 | Padroniza a tabela de contribuição e os registros de versões e referências | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) (designado) |
+| `1.6` | 26/11/2026 | Padroniza a tabela de contribuição e os registros de versões e referências | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 <p class="caption">Tabela 7 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026).</p>

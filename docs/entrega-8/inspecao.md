@@ -249,8 +249,8 @@ A Tabela 5 registra as versões do artefato.
 | `1.4` | 22/11/2026 | Inclui as sete gravações das sessões de inspeção (Etapas 1 a 7), que também compõem a apresentação da Etapa 8. | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.5` | 25/11/2026 | Consolida as Etapas 3 e 5 na síntese geral (410 respostas nas 14 fichas das Etapas 1 a 7) e vincula os vídeos externos. | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.6` | 26/11/2026 | Compara os resultados das Etapas 6 e 7 antes e depois das correções | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
-| `1.7` | 26/11/2026 | Atualiza as contagens das Etapas 4 a 7 no painel geral e vincula o histórico | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) (designado) |
-| `1.8` | 26/11/2026 | Atualiza os perfis conferidos nas Etapas 6 e 7 e as contagens da síntese | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) (designado) |
+| `1.7` | 26/11/2026 | Atualiza as contagens das Etapas 4 a 7 no painel geral e vincula o histórico | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
+| `1.8` | 26/11/2026 | Atualiza os perfis conferidos nas Etapas 6 e 7 e as contagens da síntese | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
 
 <p class="caption">Tabela 5 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026).</p>

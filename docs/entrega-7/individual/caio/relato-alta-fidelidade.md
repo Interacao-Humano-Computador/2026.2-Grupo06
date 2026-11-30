@@ -176,9 +176,9 @@ Codex (OpenAI) apoiou a consulta bibliográfica, a análise das gravações e a 
 | `1.0` | 11/11/2026 | Consolidação das sessões, resultados e decisões de reprojeto | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.1` | 15/11/2026 | Alinha a versão AF-1.2 e o procedimento à sessão executada | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.2` | 15/11/2026 | Redige os resultados pelo percurso observado nas duas sessões | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
-| `2.0` | 26/11/2026 | Explicita a caracterização disponível, o alcance documentado do consentimento, a revisão da AF-1.2 e os limites da rodada (E7-04, E7-11, E7-12 e E7-13) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) (designado) |
-| `2.1` | 26/11/2026 | Corrige o localizador do aceite de gravação e explicita os dados disponíveis sobre o piloto | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) (designado) |
-| `2.2` | 26/11/2026 | Descreve o perfil observado por pessoa e localiza o alcance do consentimento registrado (E7-04 e E7-11) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) (designado) |
+| `2.0` | 26/11/2026 | Explicita a caracterização disponível, o alcance documentado do consentimento, a revisão da AF-1.2 e os limites da rodada (E7-04, E7-11, E7-12 e E7-13) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `2.1` | 26/11/2026 | Corrige o localizador do aceite de gravação e explicita os dados disponíveis sobre o piloto | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `2.2` | 26/11/2026 | Descreve o perfil observado por pessoa e localiza o alcance do consentimento registrado (E7-04 e E7-11) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Referências
 

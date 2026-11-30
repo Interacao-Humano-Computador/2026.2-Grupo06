@@ -92,7 +92,7 @@ A Tabela 3 registra as versões desta ficha.
 | `1.1` | 22/11/2026 | Vincula a gravação da sessão de inspeção da Etapa 6. | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.2` | 25/11/2026 | Explicita artefatos, versões e vídeo recolhível. | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.3` | 26/11/2026 | Registra o antes e depois dos achados e as evidências das correções | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
-| `2.0` | 26/11/2026 | Padroniza a ficha atual, vincula cada critério à evidência e registra a revisão após as correções | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) (designado) |
+| `2.0` | 26/11/2026 | Padroniza a ficha atual, vincula cada critério à evidência e registra a revisão após as correções | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) |
 
 <p class="caption">Tabela 3 — Histórico de versão da ficha atual.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026).</p>

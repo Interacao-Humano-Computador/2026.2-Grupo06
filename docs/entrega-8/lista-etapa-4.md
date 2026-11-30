@@ -812,7 +812,7 @@ O Google Gemini e o Antigravity apoiaram a extração dos recortes com destaque 
 
 ## Histórico de versão
 
-| Versão | Data | Descrição | Autor(es) | Revisor designado |
+| Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `2.0` | 21/11/2026 | Elaboração da Lista V2 da Etapa 4 com 40 critérios por conteúdo | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 

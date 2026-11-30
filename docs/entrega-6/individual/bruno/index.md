@@ -48,6 +48,7 @@ A Tabela 2 reúne os três artefatos previstos no plano de ensino [1] para a Eta
 - **Moldura fixa e recortes móveis (`v1.0`):** 1 folha-base fixa (`PP-B01`) e 10 recortes móveis (`PP-S01-busca` a `PP-S05`), documentados em [11 fotografias no relato do papel](relato-prototipo-papel.md#material-construido-v10-moldura-fixa-e-recortes-moveis).
 - **Vídeo do teste-piloto / ensaio operacional (`03min38s`):** [assistir no YouTube](https://www.youtube.com/watch?v=2hNhL3mdKMs).
 - **Vídeo da sessão principal com `PP-P01` (`06min30s`):** [assistir no YouTube](https://www.youtube.com/watch?v=NXZXAFz9dvE), conduzida por Bruno no Google Meet com observação de Luís Henrique, Caio Breno e Israel Soares.
+- **Termo de Consentimento (TCLE assinado):** [TCLE assinado de `PP-P01`](../../../assets/docs/tcle/tcle-bruno-etapa6-assinado.pdf).
 
 ## Agradecimentos
 
@@ -60,6 +61,7 @@ O assistente Antigravity (Google DeepMind) apoiou a preparação e revisão da e
 | `1.0` | 03/11/2026 | Organização do índice individual da Etapa 6 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
 | `1.1` | 10/11/2026 | Integração do protótipo HTML, Figma e roteiros | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
 | `1.2` | 11/11/2026 | Simplificação dos acessos em botões | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
+| `1.3` | 30/11/2026 | Vincula o TCLE assinado do protótipo de papel | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
 
 <p class="caption">Tabela 3 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração para o Grupo 06 (2026).</p>

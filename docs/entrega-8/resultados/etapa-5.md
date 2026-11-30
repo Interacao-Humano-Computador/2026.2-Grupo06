@@ -91,8 +91,8 @@ A Tabela 4 registra as versões do artefato.
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `1.0` | 25/11/2026 | Consolidação das respostas e gráficos da Etapa 5. | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
-| `1.1` | 26/11/2026 | Exibe os resultados atualizados nos gráficos e nas tabelas e vincula o histórico | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) (designado) |
-| `1.2` | 26/11/2026 | Padroniza a tabela de contribuição e os registros de versões e referências | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) (designado) |
+| `1.1` | 26/11/2026 | Exibe os resultados atualizados nos gráficos e nas tabelas e vincula o histórico | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
+| `1.2` | 26/11/2026 | Padroniza a tabela de contribuição e os registros de versões e referências | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
 
 <p class="caption">Tabela 4 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026).</p>

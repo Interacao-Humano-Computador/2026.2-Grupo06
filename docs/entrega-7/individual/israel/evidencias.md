@@ -100,7 +100,7 @@ Codex (OpenAI) apoiou a conferência dos localizadores no vídeo e da visibilida
 | :---: | :---: | --- | --- | --- |
 | `1.0` | 12/11/2026 | Estruturação inicial das evidências e localizadores da alta fidelidade | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.1` | 15/11/2026 | Inclusão dos links e embeds dos vídeos gravados no YouTube (IHC Prot 1 e IHC Prot 2) com minutagens reais | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
-| `1.2` | 26/11/2026 | Registra a visibilidade e corrige os localizadores dos dois vídeos (E7-14 e E7-15) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) (designado) |
+| `1.2` | 26/11/2026 | Registra a visibilidade e corrige os localizadores dos dois vídeos (E7-14 e E7-15) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) |
 
 ## Referências
 

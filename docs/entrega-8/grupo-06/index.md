@@ -103,8 +103,8 @@ A Tabela 3 registra as versões do artefato.
 | `1.4` | 25/11/2026 | Inclui introdução, vínculos às fichas V1 das Etapas 6 e 7 e referências. | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.5` | 25/11/2026 | Inclui síntese de artefatos e versões reinspecionados. | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.6` | 26/11/2026 | Vincula o acompanhamento documental das Etapas 6 e 7 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
-| `1.7` | 26/11/2026 | Vincula o histórico das Etapas 4 a 7 e as fichas com os resultados atuais | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) (designado) |
-| `1.8` | 26/11/2026 | Padroniza a tabela de contribuição e os registros de versões e referências | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) (designado) |
+| `1.7` | 26/11/2026 | Vincula o histórico das Etapas 4 a 7 e as fichas com os resultados atuais | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
+| `1.8` | 26/11/2026 | Padroniza a tabela de contribuição e os registros de versões e referências | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 <p class="caption">Tabela 3 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026).</p>

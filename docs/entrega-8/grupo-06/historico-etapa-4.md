@@ -210,7 +210,7 @@ A Tabela 6 apresenta o histórico de versões desta ficha de inspeção.
 | `1.2` | 25/11/2026 | Explicita artefatos, versões e vídeo recolhível. | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.3` | 26/11/2026 | Registra a publicação da Ata 05 e a primeira rodada de reinspeção de correções na Etapa 4. | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.4` | 26/11/2026 | Consolida de forma impessoal a reinspeção do artefato com os 21 critérios regularizados na Etapa 4. | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
-| `1.5` | 26/11/2026 | Padroniza a tabela de contribuição e os registros de versões e referências | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) (designado) |
+| `1.5` | 26/11/2026 | Padroniza a tabela de contribuição e os registros de versões e referências | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 <p class="caption">Tabela 6 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração para o Grupo 06 (2026).</p>

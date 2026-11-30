@@ -461,7 +461,7 @@ A Tabela 2 registra a versão deste artefato.
 | :---: | :---: | --- | --- | --- |
 | `1.0` | 11/11/2026 | Critérios iniciais de conferência do relato de Caio | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `2.0` | 15/11/2026 | Reorganiza a lista no modelo da Etapa 6, com perguntas, fontes e ficha de inspeção em branco | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
-| `2.1` | 19/11/2026 | Identifica a V1 como desatualizada e liga os critérios à V2 oficial. | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) (designado) |
+| `2.1` | 19/11/2026 | Identifica a V1 como desatualizada e liga os critérios à V2 oficial. | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
 
 <p class="caption">Tabela 2 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração para o Grupo 06 (2026).</p>

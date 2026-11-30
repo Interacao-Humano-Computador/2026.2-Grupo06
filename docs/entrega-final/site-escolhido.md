@@ -71,9 +71,9 @@ A Tabela 3 registra as versões deste item.
 
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
-| `1.0` | 26/11/2026 | Redige a justificativa, o objetivo e os recortes trabalhados | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | — |
-| `1.1` | 26/11/2026 | Detalha a comparação dos portais e a relação entre os achados iniciais e as tarefas avaliadas | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | — |
-| `1.2` | 26/11/2026 | Apresenta a captura do menu em um bloco recolhível com legenda e fonte | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) (designado) |
+| `1.0` | 26/11/2026 | Redige a justificativa, o objetivo e os recortes trabalhados | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `1.1` | 26/11/2026 | Detalha a comparação dos portais e a relação entre os achados iniciais e as tarefas avaliadas | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `1.2` | 26/11/2026 | Apresenta a captura do menu em um bloco recolhível com legenda e fonte | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 <p class="caption">Tabela 3 — Histórico de versão do site escolhido.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026).</p>

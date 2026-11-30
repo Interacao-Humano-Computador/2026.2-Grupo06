@@ -51,7 +51,7 @@ Codex (OpenAI) e a transcrição local com Faster-Whisper apoiaram a localizaç�
 
 ## Histórico de versão
 
-| Versão | Data | Descrição | Autor(es) | Revisor designado |
+| Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `1.0` | 26/11/2026 | Registro retrospectivo da reunião de autoverificação da Etapa 6 (D07) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 

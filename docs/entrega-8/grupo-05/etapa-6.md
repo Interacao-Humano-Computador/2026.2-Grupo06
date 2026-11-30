@@ -116,7 +116,7 @@ A tabela abaixo indica os achados que merecem voltar à pauta na próxima revis�
 
 ## Histórico de versão
 
-| Versão | Data | Descrição | Autor(es) | Revisor designado |
+| Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `1.0` | 19/11/2026 | Registro das respostas e evidências da inspeção da Etapa 6 no Grupo 05. | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
 | `1.1` | 22/11/2026 | Vincula a gravação da sessão de inspeção da Etapa 6. | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
