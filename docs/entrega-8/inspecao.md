@@ -146,7 +146,7 @@ As sessões de inspeção da Etapa 8 foram gravadas e publicadas no YouTube na c
 | [Etapa 6](#video-etapa-6) | [youtu.be/MIcfm7qtJTg](https://youtu.be/MIcfm7qtJTg) | 8 min 33 s | [Grupo 06](grupo-06/etapa-6.md) · [Grupo 05 (−1)](grupo-05/etapa-6.md) · [Resultados](resultados/etapa-6.md) |
 | [Etapa 7](#video-etapa-7) | [youtu.be/g-zICSAWz3A](https://youtu.be/g-zICSAWz3A) | 10 min 24 s | [Grupo 06](grupo-06/etapa-7.md) · [Grupo 07 (+1)](grupo-07/etapa-7.md) · [Resultados](resultados/etapa-7.md) |
 | [Grupo 05 (−1)](#video-grupo-05) | [youtu.be/CuolulKrRGE](https://youtu.be/CuolulKrRGE) | 28 min 37 s | [Índice · Grupo 05](grupo-05/index.md) · [Etapa 2](grupo-05/etapa-2.md) · [Etapa 4](grupo-05/etapa-4.md) · [Etapa 6](grupo-05/etapa-6.md) |
-| [Grupo 07 (+1)](#video-grupo-07) | [youtu.be/dd04ibyhJ_o](https://youtu.be/dd04ibyhJ_o) | — | [Índice · Grupo 07](grupo-07/index.md) · [Etapa 1](grupo-07/etapa-1.md) · [Etapa 3](grupo-07/etapa-3.md) · [Etapa 5](grupo-07/etapa-5.md) · [Etapa 7](grupo-07/etapa-7.md) |
+| [Grupo 07 (+1)](#video-grupo-07) | [youtu.be/uDwO6SFsYpg](https://youtu.be/uDwO6SFsYpg) | — | [Índice · Grupo 07](grupo-07/index.md) · [Etapa 1](grupo-07/etapa-1.md) · [Etapa 3](grupo-07/etapa-3.md) · [Etapa 5](grupo-07/etapa-5.md) · [Etapa 7](grupo-07/etapa-7.md) |
 
 <p class="caption">Tabela 4 — Gravações das sessões de inspeção da Etapa 8.</p>
 <p class="source">Fonte: canal do grupo no YouTube, vídeos não listados publicados em 22 e 23/11/2026.</p>
@@ -220,7 +220,7 @@ As sessões de inspeção da Etapa 8 foram gravadas e publicadas no YouTube na c
 ??? note "Vídeo — Inspeções do Grupo 07 (+1): Etapas 1, 3, 5 e 7"
 
     <div style="position: relative; width: 100%; padding-bottom: 56.25%; margin: 1rem 0; height: 0; overflow: hidden;">
-      <iframe loading="lazy" style="position:absolute; inset:0; width:100%; height:100%; border:0;" src="https://www.youtube-nocookie.com/embed/dd04ibyhJ_o" title="Inspeções da Etapa 8 — Grupo 07 (+1): Etapas 1, 3, 5 e 7" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <iframe loading="lazy" style="position:absolute; inset:0; width:100%; height:100%; border:0;" src="https://www.youtube-nocookie.com/embed/uDwO6SFsYpg" title="Inspeções da Etapa 8 — Grupo 07 (+1): Etapas 1, 3, 5 e 7" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
 
 ### Roteiro

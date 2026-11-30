@@ -390,6 +390,7 @@ A Tabela 11 registra as atividades efetivamente realizadas, com suas datas e res
 | Elaboração da Lista V2 e reinspeção dos Grupos 06 e 05 (−1) na Etapa 4 — Etapa 8 | Bruno Ferreira Dornelas | 20/11/2026 | 22/11/2026 | [Lista V2](../entrega-8/lista-etapa-4.md), fichas dos [Grupos 06](../entrega-8/grupo-06/etapa-4.md) e [05](../entrega-8/grupo-05/etapa-4.md) e [conferência V1](../entrega-8/conferencia-anterior.md#grupo-06-etapa-4); revisão de Caio Breno |
 | Inspeção externa da Etapa 3 do Grupo 07 (+1) e gravação das inspeções externas — Etapa 8 | Bruno Ferreira Dornelas e equipe do Grupo 06 | 22/11/2026 | 23/11/2026 | [Ficha do Grupo 07](../entrega-8/grupo-07/etapa-3.md), [conferência V1 da Etapa 3](../entrega-8/conferencia-anterior.md#grupo-06-etapa-3) e [vídeo do Grupo 05 (−1)](https://youtu.be/CuolulKrRGE) |
 | Consolidação dos resultados das Etapas 3, 4 e 5, síntese geral e conferência V1 das Etapas 1 a 5 — Etapa 8 | Bruno Ferreira Dornelas | 21/11/2026 | 25/11/2026 | Gráficos das [Etapas 3](../entrega-8/resultados/etapa-3.md), [4](../entrega-8/resultados/etapa-4.md) e [5](../entrega-8/resultados/etapa-5.md), [síntese geral](../entrega-8/inspecao.md) (410 respostas) e [conferência V1](../entrega-8/conferencia-anterior.md) (14 fichas); revisão de Caio Breno |
+| Consolidação de Luís para a entrega final | Luís Henrique Luna de Arruda, com apoio do Codex (OpenAI) | 30/11/2026 | 30/11/2026 | Preenchimento do [item 3](../entrega-final/planejamento-execucao.md), da [coluna de contribuição](../entrega-final/contribuicoes.md), dos [itens 13 e 14](../entrega-final/facilidades-dificuldades-ia.md#luis) e [conferência documental do item 9](../entrega-final/avaliacoes-prototipos.md#conferencia-documental). Revisão por outro integrante pendente. |
 
 <p class="caption">Tabela 11 — Cronograma executado.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026).</p>
@@ -427,6 +428,7 @@ A equipe agradece o apoio do Codex (OpenAI), do Google Gemini e do Antigravity (
 | `2.15` | 26/11/2026 | Acrescenta datas e responsáveis da execução das Etapas 6 e 7 com links às sessões, versões e atas (D06) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
 | `2.16` | 26/11/2026 | Localiza as três sessões de papel de Heitor e explicita as janelas de coleta documentadas na Etapa 7 (D06) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
 | `2.17` | 29/11/2026 | Consolida na Tabela 11 as entregas individuais e coletivas faltantes da Etapa 2 (D06) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `2.18` | 30/11/2026 | Registra as atividades de Luís na consolidação da entrega final | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | Revisão por outro integrante pendente |
 
 ## Referências
 

@@ -132,14 +132,14 @@ As listas, as fichas e os gráficos estão na [Etapa 8](../entrega-8/index.md). 
 ### Inspeção do Grupo 07 (+1) · Etapas 1, 3, 5 e 7 { #grupo-07 }
 
 - Categoria no YouTube: **não listado**
-- Link: [https://youtu.be/dd04ibyhJ_o](https://youtu.be/dd04ibyhJ_o)
+- Link: [https://youtu.be/uDwO6SFsYpg](https://youtu.be/uDwO6SFsYpg)
 - Publicação: 23/11/2026
 - Fichas: [Grupo 07 · Índice](../entrega-8/grupo-07/index.md) · [Etapa 1](../entrega-8/grupo-07/etapa-1.md) · [Etapa 3](../entrega-8/grupo-07/etapa-3.md) · [Etapa 5](../entrega-8/grupo-07/etapa-5.md) · [Etapa 7](../entrega-8/grupo-07/etapa-7.md)
 
 ??? note "Vídeo — Inspeção dos artefatos do Grupo 07"
 
     <div style="position: relative; width: 100%; padding-bottom: 56.25%; margin: 1rem 0; height: 0; overflow: hidden;">
-      <iframe loading="lazy" style="position:absolute; inset:0; width:100%; height:100%; border:0;" src="https://www.youtube-nocookie.com/embed/dd04ibyhJ_o" title="Inspeção dos artefatos do Grupo 07" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <iframe loading="lazy" style="position:absolute; inset:0; width:100%; height:100%; border:0;" src="https://www.youtube-nocookie.com/embed/uDwO6SFsYpg" title="Inspeção dos artefatos do Grupo 07" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
 
 ## Agradecimentos
