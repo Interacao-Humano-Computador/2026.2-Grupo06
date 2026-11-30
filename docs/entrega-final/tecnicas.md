@@ -27,16 +27,16 @@ A Tabela 2 registra as técnicas efetivamente usadas, com finalidade, nomes dos 
 
 | Etapa | Técnica | Finalidade | Integrantes que aplicaram | Evidência |
 | --- | --- | --- | --- | --- |
-| 1 | Inspeção heurística comparativa (framework DECIDE) | Avaliar quatro portais candidatos e escolher o objeto do projeto | Todos os integrantes (um portal por pessoa) | [Sites avaliados](../entrega-1/sites-avaliados.md) |
-| 2 | Entrevista e observação | Levantar atributos dos participantes e consolidar o perfil de usuário | Cada integrante com um participante (`P1`–`P5`) | [Técnicas de coleta](../entrega-2/tecnicas-coleta.md) · [Perfil do usuário](../entrega-2/perfil-usuario.md) |
+| 1 | Inspeção heurística comparativa (framework DECIDE) | Avaliar quatro portais candidatos e escolher o objeto do projeto | Bruno, Caio, Heitor, Israel | [Sites avaliados](../entrega-1/sites-avaliados.md) |
+| 2 | Entrevista e observação | Levantar atributos dos participantes e consolidar o perfil de usuário | Bruno, Caio, Heitor, Israel e Luís | [Técnicas de coleta](../entrega-2/tecnicas-coleta.md) · [Perfil do usuário](../entrega-2/perfil-usuario.md) |
 | 2 | Análise documental | Caracterizar o perfil docente do portal | Bruno Ferreira Dornelas | [Análise documental](../entrega-2/individual/bruno/perfil-2/analise-documental.md) |
 | 2 | Análise de tarefas (HTA e CTT) | Modelar as tarefas das personas | Bruno, Caio, Heitor, Israel e Luís | [Análise de tarefas](../entrega-2/analise-tarefas.md) |
-| 3 | Definição de metas de usabilidade | Fixar as metas `M0`–`M6` e seus indicadores | Grupo 06 | [Metas de usabilidade](../entrega-3/metas-usabilidade.md) |
+| 3 | Definição de metas de usabilidade | Fixar as metas `M0`–`M6` e seus indicadores | Bruno, Caio, Heitor, Israel e Luís | [Metas de usabilidade](../entrega-3/metas-usabilidade.md) |
 | 4 | Storyboard e framework DECIDE | Planejar a avaliação formativa dos storyboards e das análises de tarefas | Bruno, Caio, Heitor, Israel e Luís | [Índice da Etapa 4](../entrega-4/index.md) |
 | 5 | Entrevista e relato de avaliação de storyboard | Avaliar os storyboards com participantes e consolidar os achados | Bruno, Caio, Heitor, Israel e Luís | [Índice da Etapa 5](../entrega-5/index.md) |
 | 6 | Prototipação em papel (molduras e recortes móveis) | Construir e avaliar com usuários as versões de baixa fidelidade | Bruno, Caio, Heitor, Israel e Luís | [Índice da Etapa 6](../entrega-6/index.md) |
 | 7 | Teste de usabilidade com protótipo navegável (metodologia de Steve Krug) | Avaliar os protótipos de alta fidelidade com 3 a 4 participantes por recorte | Bruno, Caio, Heitor, Israel e Luís | [Índice da Etapa 7](../entrega-7/index.md) |
-| 8 | Inspeção com listas de verificação (V1 e V2) | Reinspecionar os artefatos das Etapas 1 a 7 e consolidar os resultados | Todos os integrantes | [Índice da Etapa 8](../entrega-8/index.md) |
+| 8 | Inspeção com listas de verificação (V1 e V2) | Reinspecionar os artefatos das Etapas 1 a 7 e consolidar os resultados | Bruno, Caio, Heitor, Israel e Luís | [Índice da Etapa 8](../entrega-8/index.md) |
 
 </div>
 
