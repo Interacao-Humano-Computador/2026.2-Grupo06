@@ -74,7 +74,3 @@ Definir datas após confirmar a regra funcional, o participante e a disponibilid
 ## Agradecimentos
 
 O Codex (OpenAI) apoiou a organização e a redação inicial do plano. Luís Henrique Arruda Luna responde pela validação do conteúdo e por seu uso na sessão futura.
-
-## Revisão
-
-Revisores: [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) e [Bruno Ferreira Dornelas](https://github.com/brunnf). Revisão registrada em 26/11/2026, na versão 0.4.

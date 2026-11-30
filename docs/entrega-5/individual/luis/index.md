@@ -18,8 +18,6 @@ Este recorte propõe uma funcionalidade ainda inexistente no Portal do Senado: p
 
 As entrevistas de análise de tarefas e storyboard foram realizadas e estão registradas nos relatos abaixo, com os vídeos e as transcrições fornecidas. Elas documentam a compreensão de uma participante sobre a proposta; não validam a notação técnica nem regras institucionais. Regras como abertura e encerramento de inscrições, confirmação de vaga, lista de espera, cancelamento e dados exigidos ainda precisam ser definidas e validadas com o responsável pela funcionalidade.
 
-**Revisão:** Caio Breno de Souza Bezerra é o revisor dos documentos deste recorte.
-
 ## Artefatos da Etapa 5
 
 | Artefato | Situação |

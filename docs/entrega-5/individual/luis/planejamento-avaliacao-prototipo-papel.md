@@ -209,7 +209,3 @@ As Figuras 1 e 2 trazem os trechos de Barbosa e Silva usados no item de conteúd
 ## Agradecimentos
 
 O Codex (OpenAI) apoiou a organização e a redação inicial do plano. O Claude (Anthropic) apoiou a redação das correções da versão 0.4. Luís Henrique Arruda Luna responde pelo recorte e pela validação do conteúdo antes da entrega.
-
-## Revisão
-
-Revisores: [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) e [Bruno Ferreira Dornelas](https://github.com/brunnf). Revisão registrada em 26/11/2026, na versão 0.5.

@@ -8,6 +8,7 @@ A Tabela 1 registra o trabalho neste artefato.
 
 | Integrante | Contribuição | Artefato / atividade |
 | --- | --- | --- |
+| [Bruno Ferreira Dornelas](https://github.com/brunnf) | Registra facilidade e dificuldade individuais e os usos, vantagens e dificuldades de IA de Bruno | [Bruno](#bruno) · [Item 14](#item-14-ferramentas-de-ia-generativa) |
 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | Prepara os espaços individuais e registra as experiências e os usos documentados de Caio | [Conteúdo](#introducao) |
 | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | Registra facilidade e dificuldade individuais e consolida na Tabela 2 os usos declarados de IA de Bruno, Heitor, Israel e Luís | [Heitor](#heitor) · [Item 14](#item-14-ferramentas-de-ia-generativa) |
 | Codex (OpenAI) | Apoio à organização da página e à conferência das fontes | [Agradecimentos](#agradecimentos) |
@@ -24,7 +25,9 @@ Cada integrante registra uma facilidade e uma dificuldade vivenciadas no projeto
 
 ### Bruno
 
-_Campo de Bruno para uma facilidade e uma dificuldade com a atividade em que apareceram._
+**Facilidade.** Na Etapa 6, validar o fluxo de complementos de ideias com 1 moldura fixa (`PP-B01`) e 10 recortes móveis (`PP-S01-busca` a `PP-S05`) antes de programar o protótipo navegável (`AF-1.0`) permitiu identificar dúvidas de vocabulário e de retorno visual sem custo de código, orientando diretamente as telas da Etapa 7. [Relato do papel](../entrega-6/individual/bruno/relato-prototipo-papel.md#metodo-material-e-execucao).
+
+**Dificuldade.** Após modelar documentalmente o perfil Professor (Oficina Legislativa) na Etapa 2, foi necessário migrar o recorte individual na Etapa 4 para sugestão e acompanhamento de complementos de ideias legislativas (persona Letícia Oliveira) para viabilizar avaliações com participantes reais nas etapas seguintes, refazendo storyboard manual, HTA/CTT e os quatro planejamentos DECIDE. [Storyboard de Bruno](../entrega-4/individual/bruno/storyboard.md#introducao).
 
 ### Caio
 
@@ -54,13 +57,12 @@ A Tabela 2 registra as ferramentas efetivamente usadas, o artefato, a finalidade
 
 | Integrante | Ferramenta | Etapa ou artefato | Uso | Facilidade ou vantagem | Dificuldade ou desvantagem |
 | --- | --- | --- | --- | --- | --- |
-| Bruno | Antigravity (Google DeepMind) | [Relato do papel](../entrega-6/individual/bruno/relato-prototipo-papel.md#agradecimentos), [Relato de alta fidelidade](../entrega-7/individual/bruno/relato-alta-fidelidade.md#agradecimentos) e [Lista V2 da Etapa 4](../entrega-8/lista-etapa-4.md#agradecimentos) | Preparação e revisão da estrutura documental, organização de tabelas de evidências, conferência de fotografias, extração de recortes grifados e revisão editorial | A confirmar com Bruno | A confirmar com Bruno |
-| Bruno | ChatGPT (OpenAI GPT-4o) | [Perfil do usuário](../entrega-2/perfil-usuario.md#agradecimentos) e [Etapa 2 individual (Perfil 1)](../entrega-2/individual/bruno/persona.md#agradecimentos) | Estruturação, redação preliminar, formatação Markdown e geração do retrato fictício da persona Lucas Mendes | A confirmar com Bruno | A confirmar com Bruno |
-| Bruno | Claude Sonnet 5.5 (Anthropic) | [Metas de usabilidade](../entrega-3/metas-usabilidade.md#agradecimentos) e [Autoverificação V1 da Etapa 3](../verificacao/grupo-06/etapa-3/lista-verificacao.md#agradecimentos) | Organização, conferência e redação das justificativas e métricas e alinhamento das verificações da Etapa 3 | A confirmar com Bruno | A confirmar com Bruno |
-| Bruno | Codex (OpenAI) | [Perfil 2 documental](../entrega-2/individual/bruno/perfil-2/analise-documental.md#agradecimentos), [Metas](../entrega-3/metas-usabilidade.md#agradecimentos) e [Etapas 4 a 7 individuais](../entrega-7/individual/bruno/relato-alta-fidelidade.md#agradecimentos) | Pesquisa, organização e redação de instrumentos, implementação do protótipo de alta fidelidade, consolidação de evidências e registro de inspeções | A confirmar com Bruno | A confirmar com Bruno |
-| Bruno | Faster-Whisper | [Relatos da Etapa 5](../entrega-5/individual/bruno/relato-storyboard.md#agradecimentos) e [Inspeção V1 do Grupo 07 (Etapa 7)](../verificacao/grupo-07/etapa-7/lista-verificacao.md#agradecimentos) | Transcrição automática local em português (Whisper small) das gravações de avaliação e da reunião de inspeção | A confirmar com Bruno | A transcrição pode conter erros de reconhecimento, exigindo registro como paráfrases sem atribuição incerta de falas |
-| Bruno | Google Gemini | [Ata 01](../atas/ata-01.md#agradecimentos), [Ata 02](../atas/ata-02.md#agradecimentos), [Listas V1 (Etapas 1–4)](../verificacao/listas/etapa-1.md#agradecimentos) e [Lista V2 da Etapa 4](../entrega-8/lista-etapa-4.md#agradecimentos) | Transcrição e geração de anotações de reuniões, consolidação de atas, recortes grifados das fontes e estruturação Markdown das listas | Garantiu maior clareza e detalhamento das informações registradas na Ata 01 | A confirmar com Bruno |
-| Bruno | image_gen (OpenAI) | [Persona Rafael Almeida (Perfil 2)](../entrega-2/individual/bruno/perfil-2/persona.md#agradecimentos) | Geração do retrato fictício da persona Rafael Almeida | A confirmar com Bruno | A confirmar com Bruno |
+| Bruno | Antigravity (Google DeepMind) | [Relato do papel](../entrega-6/individual/bruno/relato-prototipo-papel.md#agradecimentos), [Relato de alta fidelidade](../entrega-7/individual/bruno/relato-alta-fidelidade.md#agradecimentos) e [Lista V2 da Etapa 4](../entrega-8/lista-etapa-4.md#agradecimentos) | Preparação e revisão da estrutura documental, organização de tabelas de evidências, conferência de fotografias, extração de recortes grifados e revisão editorial | Agilizou a estruturação de tabelas de evidências, a extração de recortes grifados das fontes e a conferência cruzada de links e âncoras | Tende a estender descrições ou generalizar conclusões, exigindo revisão direta com os vídeos e commits |
+| Bruno | Claude Sonnet 5.5 (Anthropic) | [Metas de usabilidade](../entrega-3/metas-usabilidade.md#agradecimentos) e [Autoverificação V1 da Etapa 3](../verificacao/grupo-06/etapa-3/lista-verificacao.md#agradecimentos) | Organização, conferência e redação das justificativas e métricas e alinhamento das verificações da Etapa 3 | Ajudou a articular metas de usabilidade (`M0`–`M6`), indicadores e evidências da Etapa 2 em tabelas rastreáveis | Exigiu conferência direta em Barbosa e Silva (2010) para validar conceitos, páginas e faixas métricas |
+| Bruno | Codex (OpenAI) | [Perfil 2 documental](../entrega-2/individual/bruno/perfil-2/analise-documental.md#agradecimentos), [Metas](../entrega-3/metas-usabilidade.md#agradecimentos) e [Etapas 4 a 7 individuais](../entrega-7/individual/bruno/relato-alta-fidelidade.md#agradecimentos) | Pesquisa, organização e redação de instrumentos, implementação do protótipo de alta fidelidade, consolidação de evidências e registro de inspeções | Viabilizou implementar rapidamente o protótipo `AF-1.0` em HTML/CSS/JS fiel ao e-Cidadania e padronizar fichas DECIDE | Ajustes finos de fluxo interativo e separação entre ajuda e mediação nas tarefas exigiram correção manual |
+| Bruno | Faster-Whisper | [Relatos da Etapa 5](../entrega-5/individual/bruno/relato-storyboard.md#agradecimentos) e [Inspeção V1 do Grupo 07 (Etapa 7)](../verificacao/grupo-07/etapa-7/lista-verificacao.md#agradecimentos) | Transcrição automática local em português (Whisper small) das gravações de avaliação e da reunião de inspeção | Transcreveu localmente em português gravações longas com minutagem, agilizando a localização de falas | Erros pontuais de reconhecimento de termos do domínio exigiram revisão no vídeo e registro em paráfrases |
+| Bruno | Google Gemini | [Ata 01](../atas/ata-01.md#agradecimentos), [Ata 02](../atas/ata-02.md#agradecimentos), [Listas V1 (Etapas 1–4)](../verificacao/listas/etapa-1.md#agradecimentos) e [Lista V2 da Etapa 4](../entrega-8/lista-etapa-4.md#agradecimentos) | Transcrição e geração de anotações de reuniões, consolidação de atas, recortes grifados das fontes e estruturação Markdown das listas | Agilizou a síntese das reuniões nas atas e a montagem dos blocos recolhíveis nas listas V1 e V2 | Anotações automáticas omitiam detalhes de horários e encaminhamentos, exigindo conferência nos vídeos e PRs |
+| Bruno | image_gen (OpenAI) | [Persona Rafael Almeida (Perfil 2)](../entrega-2/individual/bruno/perfil-2/persona.md#agradecimentos) | Geração do retrato fictício da persona Rafael Almeida | Gerou retrato fictício compatível com o perfil docente de Rafael Almeida sem expor imagem de pessoa real | Exigiu ajustes de prompt para evitar traços artificiais destoantes do contexto de professor da rede pública |
 | Caio | Claude (Anthropic) | [Site escolhido](../entrega-1/site-escolhido.md#agradecimentos) | Organização do texto e formatação Markdown | Facilitou organizar os critérios de comparação | As justificativas precisaram ser verificadas nas avaliações dos sites |
 | Caio | Codex (OpenAI) | [Relatos e correções](../entrega-8/historico.md) e modelo da entrega final | Apoio à consulta, comparação de documentos e redação | Ajudou a localizar evidências e a estruturar tabelas | Registros e interpretações precisaram ser conferidos com as versões e os vídeos |
 | Caio | Grok (xAI) | [Relato de papel](../entrega-6/individual/caio/relato-prototipo-papel.md#agradecimentos) | Apoio à organização das falas e dos localizadores | Ajudou a localizar trechos da sessão | A conferência da gravação foi necessária para confirmar o trecho e seu sentido |
@@ -87,7 +89,7 @@ A Tabela 2 registra as ferramentas efetivamente usadas, o artefato, a finalidade
 
 ## Agradecimentos
 
-Codex (OpenAI) apoiou a organização do artefato, incluindo a formatação e a conferência de referências. Antigravity e Google Gemini apoiaram o levantamento das declarações de uso de IA no repositório, a redação da seção de Heitor e a consolidação da Tabela 2 na versão 0.2.
+Codex (OpenAI) apoiou a organização do artefato, incluindo a formatação e a conferência de referências. Antigravity e Google Gemini apoiaram o levantamento das declarações de uso de IA no repositório, a redação das seções de Heitor e Bruno e a consolidação da Tabela 2 nas versões 0.2 e 0.3.
 
 ## Histórico de versão
 
@@ -95,8 +97,9 @@ A Tabela 3 registra as versões deste artefato.
 
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
-| `0.1` | 26/11/2026 | Prepara os espaços individuais e registra as experiências e os usos documentados de Caio | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
-| `0.2` | 29/11/2026 | Preenche a seção individual de Heitor (Item 13) e consolida na Tabela 2 (Item 14) os usos declarados de IA de Bruno, Heitor, Israel e Luís | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `0.1` | 26/11/2026 | Estrutura inicial e preenchimento da seção de Caio | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `0.2` | 29/11/2026 | Preenche a seção de Heitor e consolida os usos de IA na Tabela 2 | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `0.3` | 29/11/2026 | Preenche os itens 13 e 14 de Bruno | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 
 <p class="caption">Tabela 3 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026).</p>
