@@ -205,8 +205,8 @@ A Tabela 9 registra a versão deste artefato.
 | :---: | :---: | --- | --- | --- |
 | `0.1` | 03/11/2026 | Registra a sessão, o protótipo PP-1.0, os problemas e os encaminhamentos | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `0.2` | 03/11/2026 | Liga os encaminhamentos ao plano de alta fidelidade | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
-| `0.3` | 26/11/2026 | Indica a ausência de nova rodada de papel e o destino de P01–P05 (E6-04) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) (designado) |
-| `0.4` | 26/11/2026 | Caracteriza a interação de PART-PP01 pelo percurso e pela fala da sessão (E6-02) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) (designado) |
+| `0.3` | 26/11/2026 | Indica a ausência de nova rodada de papel e o destino de P01–P05 (E6-04) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
+| `0.4` | 26/11/2026 | Caracteriza a interação de PART-PP01 pelo percurso e pela fala da sessão (E6-02) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
 
 <p class="caption">Tabela 9 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração para o Grupo 06 (2026).</p>

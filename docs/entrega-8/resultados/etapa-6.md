@@ -91,8 +91,8 @@ A Tabela 4 registra as versões do artefato.
 | `1.1` | 22/11/2026 | Vincula a gravação da sessão de inspeção da Etapa 6. | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.2` | 25/11/2026 | Vincula a conferência das fichas V1 da Etapa 6. | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.3` | 26/11/2026 | Inclui o comparativo da autoinspeção e da conferência após as correções | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
-| `1.4` | 26/11/2026 | Exibe os resultados atualizados nos gráficos e nas tabelas e vincula o histórico | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) (designado) |
-| `1.5` | 26/11/2026 | Atualiza as contagens do Grupo 06 e dos blocos que incluem a caracterização dos participantes | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) (designado) |
+| `1.4` | 26/11/2026 | Exibe os resultados atualizados nos gráficos e nas tabelas e vincula o histórico | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
+| `1.5` | 26/11/2026 | Atualiza as contagens do Grupo 06 e dos blocos que incluem a caracterização dos participantes | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
 
 <p class="caption">Tabela 4 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026).</p>

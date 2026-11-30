@@ -48,7 +48,7 @@ Codex (OpenAI) apoiou a organização do artefato, incluindo a formatação e a 
 
 ## Histórico de versão
 
-| Versão | Data | Descrição | Autor(es) | Revisor designado |
+| Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `1.0` | 26/11/2026 | Consolida participantes, equipe, pilotos e evidências das dez avaliações por recorte | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
 

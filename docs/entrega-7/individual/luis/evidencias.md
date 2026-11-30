@@ -108,7 +108,7 @@ Codex (OpenAI) apoiou a conferência da visibilidade das três gravações na re
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `1.0` | 15/11/2026 | Organização dos registros audiovisuais e localizadores | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
-| `1.1` | 26/11/2026 | Registra a visibilidade conferida dos vídeos da sessão e do piloto (E7-14) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) (designado) |
+| `1.1` | 26/11/2026 | Registra a visibilidade conferida dos vídeos da sessão e do piloto (E7-14) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
 
 ## Referências
 

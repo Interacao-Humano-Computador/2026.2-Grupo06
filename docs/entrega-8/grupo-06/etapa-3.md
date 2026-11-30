@@ -139,7 +139,7 @@ Esta autoinspeção contou com o apoio de ferramentas de IA Generativa (Codex/Op
 
 ## Histórico de versão
 
-| Versão | Data | Descrição | Autor(es) | Revisor designado |
+| Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `1.0` | 19/11/2026 | Registro estruturado da autoinspeção da Etapa 3 adaptado ao modelo oficial da Etapa 8, com critérios V2 e evidências. | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.1` | 22/11/2026 | Vincula a gravação da sessão de inspeção da Etapa 3. | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |

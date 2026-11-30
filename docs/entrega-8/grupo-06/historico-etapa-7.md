@@ -172,7 +172,7 @@ A Tabela 5 registra as versões do artefato.
 | `1.1` | 22/11/2026 | Vincula a gravação da sessão de inspeção da Etapa 7. | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.2` | 25/11/2026 | Explicita artefatos, versões e vídeo recolhível. | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.3` | 26/11/2026 | Registra o antes e depois dos achados e as evidências das correções | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
-| `1.4` | 26/11/2026 | Registra as evidências complementares e atualiza o resultado do acompanhamento de 26/11 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) (designado) |
+| `1.4` | 26/11/2026 | Registra as evidências complementares e atualiza o resultado do acompanhamento de 26/11 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 <p class="caption">Tabela 5 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026).</p>

@@ -93,9 +93,9 @@ Codex (OpenAI) apoiou a organização do artefato, incluindo a formatação e a 
 
 A Tabela 3 registra as versões deste artefato.
 
-| Versão | Data | Descrição | Autor(es) | Revisor designado |
+| Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
-| `0.1` | 26/11/2026 | Prepara os espaços individuais e registra as experiências e os usos documentados de Caio | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | — |
+| `0.1` | 26/11/2026 | Prepara os espaços individuais e registra as experiências e os usos documentados de Caio | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `0.2` | 29/11/2026 | Preenche a seção individual de Heitor (Item 13) e consolida na Tabela 2 (Item 14) os usos declarados de IA de Bruno, Heitor, Israel e Luís | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 <p class="caption">Tabela 3 — Histórico de versão.</p>

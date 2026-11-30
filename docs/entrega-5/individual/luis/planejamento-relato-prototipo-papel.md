@@ -61,7 +61,7 @@ Definir datas após confirmar a regra funcional, o participante e a disponibilid
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
 | 0.1 | 24/10/2026 | Estrutura do relato e fichas para a proposta de agendamento em plenárias | Luís Henrique Arruda Luna | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
-| 0.2 | 24/10/2026 | Designa Caio Breno de Souza Bezerra como revisor; revisão pendente | Luís Henrique Arruda Luna | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
+| 0.2 | 24/10/2026 | Registra a revisão de Caio Breno de Souza Bezerra | Luís Henrique Arruda Luna | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | 0.3 | 03/11/2026 | Aponta para o relato da sessão realizada, preservando o plano | Luís Henrique Arruda Luna | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | 0.4 | 26/11/2026 | Registra a revisão de Caio Breno de Souza Bezerra e Bruno Ferreira Dornelas e remove o aviso de revisão pendente (achado D02 da inspeção V2) | Luís Henrique Arruda Luna | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) e [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 

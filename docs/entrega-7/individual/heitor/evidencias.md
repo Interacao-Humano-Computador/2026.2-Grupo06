@@ -101,7 +101,7 @@ A Tabela 4 registra o histórico deste artefato.
 | :---: | :---: | --- | --- | --- |
 | `1.0` | 15/11/2026 | Criação da página de vídeos e localizadores por tarefa da alta fidelidade | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.1` | 15/11/2026 | Incorporação dos três vídeos Não Listados no YouTube (`AF-H01` a `AF-H03`) com durações, embeds `youtube-nocookie` e minutagens reais | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
-| `1.2` | 26/11/2026 | Corrige os limites dos trechos de localização, preenchimento, revisão e confirmação da sessão AF-H03 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) (designado) |
+| `1.2` | 26/11/2026 | Corrige os limites dos trechos de localização, preenchimento, revisão e confirmação da sessão AF-H03 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) |
 
 <p class="caption">Tabela 4 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração para o Grupo 06 (2026).</p>

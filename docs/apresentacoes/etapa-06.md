@@ -142,7 +142,7 @@ A Tabela 2 registra a versão deste artefato.
 | `0.3` | 03/11/2026 | Inclui a gravação individual de Caio e separa um espaço por integrante | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `0.4` | 03/11/2026 | Inclui a gravação individual de Luís | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `0.5` | 03/11/2026 | Inclusão do vídeo da apresentação individual de Bruno Ferreira Dornelas | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
-| `0.6` | 26/11/2026 | Confere os quatro links publicados e explicita a pendência do vídeo individual de Heitor (D09) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) (designado) |
+| `0.6` | 26/11/2026 | Confere os quatro links publicados e explicita a pendência do vídeo individual de Heitor (D09) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `0.7` | 29/11/2026 | Incorpora o player do vídeo individual de Israel e atualiza Tabela 1 e percurso (D09) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 

@@ -100,7 +100,7 @@ Codex (OpenAI) apoiou a organização do artefato, incluindo a formatação e a 
 
 A Tabela 3 registra as versões deste artefato.
 
-| Versão | Data | Descrição | Autor(es) | Revisor designado |
+| Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `0.1` | 26/11/2026 | Prepara a estrutura, as fontes e os campos de preenchimento | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.0` | 29/11/2026 | Consolida as ferramentas efetivamente utilizadas da Etapa 1 à Etapa 8 com evidências do repositório | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |

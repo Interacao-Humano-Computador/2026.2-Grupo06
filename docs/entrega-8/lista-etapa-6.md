@@ -489,7 +489,7 @@ O critério [E6-C20](../verificacao/listas/etapa-6.md#e6-c20) foi deslocado para
 
 ## Histórico de versão
 
-| Versão | Data | Descrição | Autor(es) | Revisor designado |
+| Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `2.0` | 19/11/2026 | Revisão dos critérios e registro de correspondência com a V1. | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) |
 | `2.1` | 19/11/2026 | Amplia o contexto dos recortes de referência e identifica a V1 nos vínculos. | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) |

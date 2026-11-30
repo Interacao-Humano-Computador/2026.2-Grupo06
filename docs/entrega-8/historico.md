@@ -51,7 +51,7 @@ A Tabela 3 registra as versões do artefato.
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `1.0` | 26/11/2026 | Reúne as fichas originais e as correções verificadas | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
-| `1.1` | 26/11/2026 | Atualiza o comparativo das Etapas 6 e 7 e completa a documentação do histórico | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) (designado) |
+| `1.1` | 26/11/2026 | Atualiza o comparativo das Etapas 6 e 7 e completa a documentação do histórico | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 <p class="caption">Tabela 3 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026).</p>

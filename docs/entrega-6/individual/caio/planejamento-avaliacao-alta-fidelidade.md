@@ -148,8 +148,8 @@ A Tabela 6 registra a versão deste artefato.
 | :---: | :---: | --- | --- | --- |
 | `0.1` | 03/11/2026 | Elaboração do planejamento da avaliação de alta fidelidade | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.0` | 15/11/2026 | Alinha método, tarefas, agenda e indicadores à sessão presencial de 11/11 e à AF-1.2 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
-| `2.0` | 26/11/2026 | Explicita a amostra formativa, a duração para replicação e o protocolo e registro disponível do piloto (E6-08, E6-10 e E6-11) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) (designado) |
-| `2.1` | 26/11/2026 | Inclui a ficha do piloto, os pontos de verificação e a passagem do ensaio para a coleta principal (E6-11) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) (designado) |
+| `2.0` | 26/11/2026 | Explicita a amostra formativa, a duração para replicação e o protocolo e registro disponível do piloto (E6-08, E6-10 e E6-11) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `2.1` | 26/11/2026 | Inclui a ficha do piloto, os pontos de verificação e a passagem do ensaio para a coleta principal (E6-11) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 
 <p class="caption">Tabela 6 — Histórico de versão.</p>

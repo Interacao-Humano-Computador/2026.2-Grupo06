@@ -150,7 +150,7 @@ O Codex (OpenAI) apoiou a consulta das fontes e a preparação da ficha-base des
 | :---: | :---: | --- | --- | --- |
 | `0.1` | 03/11/2026 | Elaboração da ficha de inspeção da Etapa 6 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.0` | 04/11/2026 | Criação da página de inspeção da Etapa 6 do Grupo 07 com vídeo da reunião e lista de verificação | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) e [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
-| `1.1` | 06/11/2026 | Preenchimento das tabelas de desenvolvimento, conteúdo e síntese com base na reunião de inspeção do Grupo 05 | [Luis Henrique Arruda Luna](https://github.com/Donnk61) | — |
+| `1.1` | 06/11/2026 | Preenchimento das tabelas de desenvolvimento, conteúdo e síntese com base na reunião de inspeção do Grupo 05 | [Luis Henrique Arruda Luna](https://github.com/Donnk61) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Referências
 

@@ -187,8 +187,8 @@ A Tabela 7 registra a versão deste artefato.
 | `0.2` | 03/11/2026 | Incorpora a gravação com PAP-P01, a duração e os localizadores de PP-T1–PP-T4 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `0.3` | 03/11/2026 | Substitui o gabarito impresso pelas fotografias do papel usado na sessão | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `0.4` | 15/11/2026 | Atualiza o reprojeto citado de AF-1.1 para a AF-1.2 avaliada na Etapa 7 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
-| `0.5` | 26/11/2026 | Distingue as decisões anteriores à sessão dos encaminhamentos e do reteste após o papel (E6-04) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) (designado) |
-| `0.6` | 26/11/2026 | Caracteriza a interação de PAP-P01 com trechos verificáveis da sessão de papel (E6-02) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) (designado) |
+| `0.5` | 26/11/2026 | Distingue as decisões anteriores à sessão dos encaminhamentos e do reteste após o papel (E6-04) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `0.6` | 26/11/2026 | Caracteriza a interação de PAP-P01 com trechos verificáveis da sessão de papel (E6-02) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 
 <p class="caption">Tabela 7 — Histórico de versão.</p>

@@ -64,7 +64,7 @@ O Codex (OpenAI) e o Grok (xAI) apoiaram a padronização dos participantes e a 
 | `1.6` | 15/11/2026 | Inclui o vídeo individual de Caio na apresentação da Etapa 7 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.7` | 22/11/2026 | Inclui a página da Etapa 8 com as sete gravações das inspeções | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.8` | 23/11/2026 | Adiciona os links das gravações das inspeções externas do Grupo 05 (−1) e do Grupo 07 (+1) na Etapa 8 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
-| `1.9` | 26/11/2026 | Atualiza a cobertura dos vídeos de apresentação das Etapas 6 e 7 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) (designado) |
+| `1.9` | 26/11/2026 | Atualiza a cobertura dos vídeos de apresentação das Etapas 6 e 7 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Referências
 

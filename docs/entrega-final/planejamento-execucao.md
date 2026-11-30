@@ -59,7 +59,7 @@ Codex (OpenAI) apoiou a organização do artefato, incluindo a formatação e a 
 
 A Tabela 4 registra as versões deste artefato.
 
-| Versão | Data | Descrição | Autor(es) | Revisor designado |
+| Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `0.1` | 26/11/2026 | Prepara a estrutura, as fontes e os campos de preenchimento | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) |
 | `0.2` | 29/11/2026 | Preenche o Item 4 (Tabela 3) com a execução das Etapas 1 a 8, fases de Mayhew e correções de 29/11/2026 | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |

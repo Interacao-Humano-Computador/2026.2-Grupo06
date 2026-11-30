@@ -135,7 +135,7 @@ A Tabela 5 registra as versões do artefato.
 | :---: | :---: | --- | --- | --- |
 | `1.0` | 19/11/2026 | Abertura da Etapa 8 e integração das listas V2, fichas e gráficos. | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.1` | 19/11/2026 | Organiza listas, resultados e fichas por etapa e publica o vínculo entre V1 e V2. | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
-| `1.2` | 19/11/2026 | Detalha as contribuições por página e registra os revisores designados. | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `1.2` | 19/11/2026 | Detalha as contribuições por página e registra os revisores. | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.3` | 21/11/2026 | Integra as listas de verificação V2 das Etapas 1 e 2 e seus vínculos com as fichas V1. | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.4` | 21/11/2026 | Integra as quatro fichas V2 e os resultados consolidados das Etapas 1 e 2 (total de 208 respostas em oito fichas). | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.5` | 22/11/2026 | Integra com `main`, preservando as listas V2 e fichas das Etapas 3 e 5 ao lado das Etapas 1, 2, 6 e 7. | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
@@ -144,8 +144,8 @@ A Tabela 5 registra as versões do artefato.
 | `1.8` | 23/11/2026 | Vincula as listas V1 não preenchidas das Etapas 1, 2 e 3. | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.9` | 25/11/2026 | Sincroniza as 14 fichas V2 (410 respostas nas Etapas 1 a 7) e as 14 fichas históricas da conferência V1 (369 respostas). | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.10` | 26/11/2026 | Liga o comparativo após as correções das Etapas 6 e 7 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
-| `1.11` | 26/11/2026 | Atualiza a apresentação dos resultados e dá acesso ao histórico da inspeção V2 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) (designado) |
-| `1.12` | 26/11/2026 | Atualiza os totais das fichas e padroniza as tabelas e a figura do plano de ensino | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) (designado) |
+| `1.11` | 26/11/2026 | Atualiza a apresentação dos resultados e dá acesso ao histórico da inspeção V2 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
+| `1.12` | 26/11/2026 | Atualiza os totais das fichas e padroniza as tabelas e a figura do plano de ensino | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 <p class="caption">Tabela 5 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026).</p>

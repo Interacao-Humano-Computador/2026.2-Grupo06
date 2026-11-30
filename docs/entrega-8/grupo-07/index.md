@@ -78,7 +78,7 @@ A sessão de inspeção dos artefatos do Grupo 07 (+1, PCI Concursos — Etapas 
 
 ## Histórico de versão
 
-| Versão | Data | Descrição | Autor(es) | Revisor designado |
+| Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `1.0` | 19/11/2026 | Organização do acesso às fichas V1 e V2 da Etapa 7 do Grupo 07. | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) |
 | `1.1` | 21/11/2026 | Inclui acesso às fichas V1 e V2 da Etapa 1 do Grupo 07. | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
