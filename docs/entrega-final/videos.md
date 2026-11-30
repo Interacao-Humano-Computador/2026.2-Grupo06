@@ -76,7 +76,7 @@ Nas Etapas 2, 4, 5, 6 e 7, as [Atas 08](../atas/ata-08.md), [05](../atas/ata-05.
 | 8 | Verificação / Apresentação | [Autoinspeção V2 da Etapa 7 — Grupo 06](https://youtu.be/g-zICSAWz3A) ([histórico](../entrega-8/grupo-06/historico-etapa-7.md#recorte-e-versoes-reinspecionadas)) | Sim | Sim | Sim | Sim | Sim |
 | 8 | Verificação / Apresentação | [Inspeção externa V2 do Grupo 05 (−1) — Etapas 2, 4 e 6](https://youtu.be/CuolulKrRGE) ([índice](../entrega-8/grupo-05/index.md#gravacao-da-inspecao)) | Sim | Sim | — | Sim | Sim |
 | 8 | Verificação / Apresentação | [Inspeção externa V2 do Grupo 07 (+1) — Etapas 1, 3, 5 e 7](https://youtu.be/uDwO6SFsYpg) ([índice](../entrega-8/grupo-07/index.md#gravacao-da-inspecao)) | Sim | Sim | Sim | Sim | Sim |
-| Final | Apresentação | [Vídeo da entrega final do trabalho de IHC 2026.2 — Senado Federal](https://youtu.be/f0cfDFHXy5o) ([seção](#apresentacao-final)) | Sim | Sim | Sim | Sim | Sim |
+| Final | Apresentação | [Vídeo da entrega final do trabalho de IHC 2026.2 — Senado Federal](https://youtu.be/f0cfDFHXy5o) ([página](../apresentacoes/entrega-final.md#video)) | Sim | Sim | Sim | Sim | Sim |
 
 </div>
 
@@ -117,7 +117,7 @@ A Tabela 3 lista todos os vídeos de apresentação das Etapas 1 a 8 e da entreg
 | 8 | [Inspeção V2 da Etapa 7 — Grupo 06](https://youtu.be/g-zICSAWz3A) ([página](../apresentacoes/etapa-08.md#etapa-7)) | Bruno Ferreira Dornelas, Caio Breno de Souza Bezerra, Heitor Pinheiro Gonçalves das Chagas, Israel Soares de Paiva e Luís Henrique Arruda Luna |
 | 8 | [Inspeção externa V2 do Grupo 05 (−1) — Etapas 2, 4 e 6](https://youtu.be/CuolulKrRGE) ([página](../apresentacoes/etapa-08.md#grupo-05)) | Bruno Ferreira Dornelas, Caio Breno de Souza Bezerra, Israel Soares de Paiva e Luís Henrique Arruda Luna |
 | 8 | [Inspeção externa V2 do Grupo 07 (+1) — Etapas 1, 3, 5 e 7](https://youtu.be/uDwO6SFsYpg) ([página](../apresentacoes/etapa-08.md#grupo-07)) | Bruno Ferreira Dornelas, Caio Breno de Souza Bezerra, Heitor Pinheiro Gonçalves das Chagas, Israel Soares de Paiva e Luís Henrique Arruda Luna |
-| Final | [Vídeo da entrega final do trabalho de IHC 2026.2 — Senado Federal](https://youtu.be/f0cfDFHXy5o) ([seção](#apresentacao-final)) | Bruno Ferreira Dornelas, Caio Breno de Souza Bezerra, Heitor Pinheiro Gonçalves das Chagas, Israel Soares de Paiva e Luís Henrique Arruda Luna |
+| Final | [Vídeo da entrega final do trabalho de IHC 2026.2 — Senado Federal](https://youtu.be/f0cfDFHXy5o) ([página](../apresentacoes/entrega-final.md#video)) | Bruno Ferreira Dornelas, Caio Breno de Souza Bezerra, Heitor Pinheiro Gonçalves das Chagas, Israel Soares de Paiva e Luís Henrique Arruda Luna |
 
 <p class="caption">Tabela 3 — Vídeos das apresentações e integrantes que gravaram.</p>
 <p class="source">Fonte: índice e páginas de apresentações do Grupo 06 (2026).</p>
@@ -126,7 +126,7 @@ A Tabela 3 lista todos os vídeos de apresentação das Etapas 1 a 8 e da entreg
 
 - Título: **Vídeo da entrega final do trabalho de IHC 2026.2 — Senado Federal**
 - Categoria no YouTube: **não listado**
-- Link direto: [https://youtu.be/f0cfDFHXy5o](https://youtu.be/f0cfDFHXy5o)
+- Link direto: [https://youtu.be/f0cfDFHXy5o](https://youtu.be/f0cfDFHXy5o) · [Página em Registros → Apresentações](../apresentacoes/entrega-final.md)
 - Data de publicação: 30/11/2026
 - Participantes: Bruno Ferreira Dornelas, Caio Breno de Souza Bezerra, Heitor Pinheiro Gonçalves das Chagas, Israel Soares de Paiva e Luís Henrique Arruda Luna
 

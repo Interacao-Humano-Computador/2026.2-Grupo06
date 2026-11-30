@@ -8,7 +8,7 @@ A Tabela 1 registra quem atuou neste artefato.
 
 | Integrante | Contribuição | Artefato / atividade |
 | --- | --- | --- |
-| [Bruno Ferreira Dornelas](https://github.com/brunnf) | Índice das apresentações e responsabilidade pelo vídeo | [Etapa 1](etapa-01.md), [Etapa 3](etapa-03.md), [Etapa 4](etapa-04.md) e [Apresentação final](../entrega-final/videos.md#apresentacao-final) |
+| [Bruno Ferreira Dornelas](https://github.com/brunnf) | Índice das apresentações e responsabilidade pelo vídeo | [Etapa 1](etapa-01.md), [Etapa 3](etapa-03.md), [Etapa 4](etapa-04.md) e [Entrega final](entrega-final.md) |
 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | Página da Etapa 5 e vídeo individual | [Etapa 5](etapa-05.md) |
 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | Página da Etapa 6 e vídeo individual | [Etapa 6](etapa-06.md#caio-breno-de-souza-bezerra) |
 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | Página da Etapa 7 e vídeo individual | [Etapa 7](etapa-07.md#caio-breno-de-souza-bezerra) |
@@ -33,7 +33,7 @@ Quem produziu o artefato apresenta o próprio artefato. Se alguém que não trab
 | 6 | 05/11/2026 | Quatro vídeos individuais não listados. Pendência identificada na [seção de Heitor](etapa-06.md#heitor-pinheiro-goncalves-das-chagas) | Bruno Ferreira, Caio Breno, Israel Soares e Luís Henrique | [Etapa 6](etapa-06.md) |
 | 7 | 17/11/2026 | Cinco vídeos individuais não listados | Bruno Ferreira, Caio Breno, Heitor Pinheiro, Israel Soares e Luís Henrique | [Etapa 7](etapa-07.md) |
 | 8 | 24/11/2026 | Nove gravações das inspeções — Grupo 06: [Etapa 1](https://youtu.be/W6Q3sFknr8w), [Etapa 2](https://youtu.be/EeMy9lV66Q8), [Etapa 3](https://youtu.be/FojGmm4kSGo), [Etapa 4](https://youtu.be/WXFuTJWdJW4), [Etapa 5](https://youtu.be/Xw5uybDebsc), [Etapa 6](https://youtu.be/MIcfm7qtJTg), [Etapa 7](https://youtu.be/g-zICSAWz3A) · Externas: [Grupo 05 (−1)](https://youtu.be/CuolulKrRGE) e [Grupo 07 (+1)](https://youtu.be/uDwO6SFsYpg) | Grupo 06 | [Etapa 8](etapa-08.md) |
-| Final | 30/11/2026 (avaliação de 01 a 08/12/2026) | [YouTube](https://youtu.be/f0cfDFHXy5o) | Bruno Ferreira, Caio Breno, Heitor Pinheiro, Israel Soares e Luís Henrique | [Apresentação final](../entrega-final/videos.md#apresentacao-final) |
+| Final | 30/11/2026 (avaliação de 01 a 08/12/2026) | [YouTube](https://youtu.be/f0cfDFHXy5o) | Bruno Ferreira, Caio Breno, Heitor Pinheiro, Israel Soares e Luís Henrique | [Entrega final](entrega-final.md) |
 
 <p class="caption">Tabela 2 — Vídeos de apresentação do projeto.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026).</p>
@@ -67,6 +67,7 @@ O Codex (OpenAI) e o Grok (xAI) apoiaram a padronização dos participantes e a 
 | `1.9` | 26/11/2026 | Atualiza a cobertura dos vídeos de apresentação das Etapas 6 e 7 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `2.0` | 30/11/2026 | Atualiza os cinco links individuais publicados na linha da Etapa 5 da Tabela 2 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `2.1` | 30/11/2026 | Inclui o link da apresentação final na Tabela 2 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
+| `2.2` | 30/11/2026 | Vincula a página própria da apresentação da Entrega Final | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 
 ## Referências
 

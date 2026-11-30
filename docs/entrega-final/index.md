@@ -22,6 +22,7 @@ O Grupo 06 investigou a usabilidade do Portal do Senado Federal e propôs melhor
 A gravação da [apresentação final no YouTube](https://youtu.be/f0cfDFHXy5o) (categoria **não listado**, publicada em **30/11/2026**) também está incorporada em [Itens 10 e 12 · Vídeos](videos.md#apresentacao-final), e a matriz consolidada de participações está disponível no [Google Sheets](https://docs.google.com/spreadsheets/d/1if-Giqc5rqm7k2vzFP1JBhwlNhe00e2wvnVQj-dhmQc/edit?gid=1318396781#gid=1318396781). O [cronograma do projeto](../entrega-1/cronograma.md#projeto-final) reúne os marcos de revisão, gravação e edição.
 
 [Assistir à apresentação final (YouTube)](https://youtu.be/f0cfDFHXy5o){ .md-button .md-button--primary }
+[Página da apresentação](../apresentacoes/entrega-final.md){ .md-button }
 [Planilha de contribuições (Google Sheets)](https://docs.google.com/spreadsheets/d/1if-Giqc5rqm7k2vzFP1JBhwlNhe00e2wvnVQj-dhmQc/edit?gid=1318396781#gid=1318396781){ .md-button }
 
 ## Checklist do plano de ensino
