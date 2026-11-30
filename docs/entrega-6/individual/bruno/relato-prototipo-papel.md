@@ -62,13 +62,14 @@ A Tabela 2 sintetiza a equipe e as condições efetivas da coleta realizada em *
 | Participante principal (`PP-P01`) | Estudante, usuário de computador e celular; sem participação nas entrevistas da Etapa 5 |
 | Teste-piloto / ensaio operacional | Gravado por Bruno em `03/11/2026` (`03min38s`), antes da sessão com `PP-P01` |
 | Modalidade e versão avaliada | Google Meet com câmera voltada para a mesa; material modular em papel `v1.0` |
+| Consentimento ético | Participação, gravação e divulgação autorizadas ([TCLE assinado](../../../assets/docs/tcle/tcle-bruno-etapa6-assinado.pdf)) |
 
 <p class="caption">Tabela 2 — Equipe, participante e condições da sessão.</p>
 <p class="source">Fonte: registros da coleta de 03/11/2026.</p>
 
 **Caracterização:** Na caracterização inicial respondida antes do início das tarefas, `PP-P01` (estudante) relatou utilizar computador e celular e já ter considerado sugerir uma mudança legislativa no portal, desistindo ao encontrar várias ideias parecidas com a sua — nenhuma idêntica — sem possibilidade de propor um ajuste ou somar embasamento com seus conhecimentos a uma proposta existente, o que o desestimulou de criar uma nova ideia do zero sujeita à meta de 20 mil apoios. Ao pesquisar novamente o assunto no portal algum tempo depois, percebeu que apenas uma daquelas propostas semelhantes havia alcançado os 20 mil apoios, aparentando não ter avançado posteriormente, e apontou a ausência de avisos por e-mail sobre as ideias apoiadas como principal obstáculo para retornar e acompanhar resultados.
 
-**Questões éticas:** O consentimento para gravação foi confirmado no início da sessão ([00:18–00:24](https://www.youtube.com/watch?v=NXZXAFz9dvE&t=18s)), enquadrando apenas as folhas sobre a mesa, sem exposição facial. Embora o prenome do participante tenha sido pronunciado na saudação inicial da gravação, este relato utiliza exclusivamente o código **`PP-P01`**, mantendo dados de identificação fora do texto público e preservando o compromisso de exclusão dos arquivos brutos em até 30 dias após o encerramento da disciplina.
+**Questões éticas:** O consentimento foi formalizado no [TCLE assinado](../../../assets/docs/tcle/tcle-bruno-etapa6-assinado.pdf) e confirmado no início da sessão ([00:18–00:24](https://www.youtube.com/watch?v=NXZXAFz9dvE&t=18s)), enquadrando apenas as folhas sobre a mesa, sem exposição facial. Embora o prenome do participante tenha sido pronunciado na saudação inicial da gravação, este relato utiliza exclusivamente o código **`PP-P01`**, mantendo dados de identificação fora do texto público e preservando o compromisso de exclusão dos arquivos brutos em até 30 dias após o encerramento da disciplina.
 
 ### Material construído (`v1.0`) — Moldura fixa e recortes móveis
 
@@ -253,6 +254,7 @@ A biblioteca `youtube-transcript-api` foi utilizada para extrair a transcrição
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `1.0` | 03/11/2026 | Relato do protótipo de papel com vídeos, peças e problemas | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
+| `1.1` | 30/11/2026 | Vincula o TCLE assinado da avaliação em papel | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Luís Henrique Arruda Luna](https://github.com/Donnk61) |
 
 <p class="caption">Tabela 10 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração do projeto (2026).</p>
