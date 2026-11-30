@@ -27,7 +27,7 @@ Os critérios da etapa estão na [Lista de verificação da Etapa 5](../verifica
 
 ## Vídeos
 
-Cada pessoa incorpora a própria gravação de apresentação na seção correspondente. Os vídeos de Bruno Ferreira Dornelas e de Caio Breno de Souza Bezerra já estão publicados. As entrevistas de Luís e o piloto conjunto aparecem em seção separada, pois não são a gravação da apresentação individual.
+Cada pessoa incorpora a própria gravação de apresentação na seção correspondente. Os cinco vídeos individuais de Bruno Ferreira Dornelas, Caio Breno de Souza Bezerra, Heitor Pinheiro Gonçalves das Chagas, Israel Soares de Paiva e Luís Henrique Luna de Arruda estão publicados abaixo. As entrevistas de Luís e o piloto conjunto aparecem em seção separada, pois não são a gravação da apresentação individual.
 
 ### Bruno Ferreira Dornelas
 
@@ -196,6 +196,7 @@ Grok (xAI) apoiou a estruturação desta página conforme as informações forne
 | `0.5` | 25/10/2026 | Inclui a gravação individual da apresentação de Luís Henrique | Luís Henrique Luna de Arruda | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `0.6` | 25/11/2026 | Atualiza recorte e vínculos de Bruno na Tabela 1 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `0.7` | 29/11/2026 | Incorpora o player do vídeo individual de Israel Soares de Paiva e padroniza seu registro (D09) | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `0.8` | 30/11/2026 | Atualiza o texto de abertura da seção de vídeos com as cinco gravações individuais publicadas | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Referências
 

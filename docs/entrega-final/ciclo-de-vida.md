@@ -61,10 +61,15 @@ A equipe agradece ao Google Gemini o apoio na organização do texto e na format
 
 ## Histórico de versão
 
+A Tabela 3 registra as versões deste artefato.
+
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `0.1` | 26/11/2026 | Prepara a estrutura, as fontes e os campos de preenchimento | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.0` | 30/11/2026 | Retoma o Processo de Design da Etapa 1, redige a justificativa de Mayhew e preenche as fases aplicadas | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
+
+<p class="caption">Tabela 3 — Histórico de versão.</p>
+<p class="source">Fonte: elaboração do Grupo 06 (2026).</p>
 
 ## Referências
 

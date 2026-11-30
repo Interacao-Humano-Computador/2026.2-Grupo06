@@ -11,7 +11,9 @@ A Tabela 1 registra quem atuou neste artefato.
 
 | Integrante | Contribuição | Artefato / atividade |
 | --- | --- | --- |
-| [Bruno Ferreira Dornelas](https://github.com/brunnf) | Criação da estrutura da lista de verificação | [Lista de verificação](lista-verificacao.md) |
+| [Bruno Ferreira Dornelas](https://github.com/brunnf) | Criação da estrutura da lista de verificação e condução do registro | [Lista de verificação](lista-verificacao.md) |
+| [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | Participação na reunião de inspeção de 07/09/2026 e revisão técnica da ficha | [Vídeo de verificação](#video-de-verificacao) · [Histórico de versão](#historico-de-versao) |
+| [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01), [Israel Soares de Paiva](https://github.com/IsraelSoares-25) e [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | Participação na reunião de inspeção dos artefatos da Etapa 1 do Grupo 07 | [Vídeo de verificação](#video-de-verificacao) |
 
 <p class="caption">Tabela 1 — Contribuição neste artefato.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026).</p>
@@ -101,6 +103,7 @@ A Tabela 4 apresenta os itens de conteúdo da disciplina verificados na Entrega 
 | `1.0` | 07/09/2026 | Criação da estrutura da lista de verificação | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.1` | 07/09/2026 | Adição do vídeo de verificação da Etapa 1 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.2` | 05/10/2026 | Padronização do vídeo em bloco expansível | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
+| `1.3` | 30/11/2026 | Registra na Tabela 1 os integrantes presentes na gravação de 07/09/2026 e a revisão técnica | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Referências
 

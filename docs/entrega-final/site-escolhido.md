@@ -63,7 +63,7 @@ Os relatos da Etapa 7 registram o que as pessoas fizeram nas simulações e as l
 
 ## Agradecimentos
 
-Codex (OpenAI) apoiou a redação, a formatação e a conferência das referências.
+Codex (OpenAI) apoiou a redação, a formatação e a conferência das referências. A responsabilidade pelo conteúdo é do autor.
 
 ## Histórico de versão
 

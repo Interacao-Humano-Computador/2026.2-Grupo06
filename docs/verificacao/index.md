@@ -9,7 +9,7 @@ A Tabela 1 registra quem atuou neste artefato.
 | Integrante | Contribuição | Artefato / atividade |
 | --- | --- | --- |
 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | Criação da seção de verificação | [Estrutura](index.md#estrutura) |
-| [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | Inclusão da lista da Etapa 5 | [Estrutura](#estrutura) |
+| [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | Elaboração e inclusão das listas V1 das Etapas 5, 6 e 7 e abertura das fichas das Etapas 6 e 7 | [Etapa 5](listas/etapa-5.md) · [Etapa 6](listas/etapa-6.md) · [Etapa 7](listas/etapa-7.md) |
 | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | Inclusão da autoverificação da Etapa 5 e da inspeção da Etapa 5 do Grupo 07 | [Estrutura](#estrutura) |
 | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | Participação na inspeção da Etapa 5 do Grupo 07 | [Estrutura](#estrutura) |
 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | Inclusão dos acessos às inspeções da Etapa 7 dos Grupos 06 e 07 e das listas V1 das Etapas 1, 2, 3 e 4 | [Estrutura](#estrutura) |
@@ -70,6 +70,7 @@ O Codex (OpenAI) apoiou a atualização dos acessos às inspeções da Etapa 7.
 | `2.1` | 22/11/2026 | Inclui o acesso às gravações das inspeções da Etapa 8 | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `2.2` | 23/11/2026 | Vincula a Etapa 3 às reinspeções e resultados da Etapa 8 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `2.3` | 23/11/2026 | Inclusão das listas V1 não preenchidas das Etapas 1, 2 e 3 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
+| `2.4` | 30/11/2026 | Explicita na Tabela 1 a elaboração e inclusão das listas V1 das Etapas 5, 6 e 7 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Referências
 

@@ -8,7 +8,8 @@ A Tabela 1 registra a contribuição neste artefato.
 
 | Integrante | Contribuição | Artefato / atividade |
 | --- | --- | --- |
-| [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | Preparação das tabelas de inspeção da Etapa 6 | [Conteúdo](#introducao) |
+| [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | Elaboração da lista base de critérios, preparação das tabelas de inspeção da Etapa 6 e participação na autoverificação | [Lista da Etapa 6](../../listas/etapa-6.md) · [Ata 06](../../../atas/ata-06.md) |
+| [Bruno Ferreira Dornelas](https://github.com/brunnf), [Israel Soares de Paiva](https://github.com/IsraelSoares-25) e [Luís Henrique Arruda Luna](https://github.com/Donnk61) | Participação na reunião de autoverificação de 03/11/2026 | [Identificação da inspeção](#identificacao-da-inspecao) · [Ata 06](../../../atas/ata-06.md) |
 | Codex (OpenAI) | Apoio à consulta bibliográfica, redação, telas e organização | [Agradecimentos](#agradecimentos) |
 
 <p class="caption">Tabela 1 — Contribuição neste artefato.</p>
@@ -22,7 +23,8 @@ Ficha para autoverificação dos artefatos do Grupo 06. As perguntas, autores, r
 
 Preencher endereço do site, commit ou versão, data, início/fim, avaliadores, link autorizado da reunião e escopo inspecionado.
 
-- **Data e horário:** 03/11/2026, 23:30
+- **Data e horário:** 03/11/2026, 23:28–23:41 ([Ata 06](../../../atas/ata-06.md))
+- **Participantes:** Bruno Ferreira Dornelas, Caio Breno de Souza Bezerra, Israel Soares de Paiva e Luís Henrique Arruda Luna
 - **Gravação da inspeção (não listado):** [https://youtu.be/4NBUrR3I9ZE](https://youtu.be/4NBUrR3I9ZE)
 - **Escopo:** artefatos individuais da Etapa 6 do Grupo 06.
  **Sim** exige evidência completa; **Incompleto**, evidência parcial; **Não**, ausência; vazio, não inspecionado.
@@ -93,6 +95,7 @@ A Tabela 4 registra a versão deste artefato.
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `0.1` | 03/11/2026 | Elaboração da ficha de autoverificação da Etapa 6 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `0.2` | 30/11/2026 | Vincula a Ata 06, explicita os participantes da autoverificação e a autoria da lista base na Tabela 1 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 <p class="caption">Tabela 4 — Histórico de versão.</p>
 <p class="source">Fonte: elaboração para o Grupo 06 (2026).</p>

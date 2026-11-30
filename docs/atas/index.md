@@ -10,10 +10,12 @@ A Tabela 1 registra quem atuou neste artefato.
 | --- | --- | --- |
 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | Índice das atas | [Reuniões](index.md#reunioes) |
 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | Registro da Ata 01 | [Ata 01](ata-01.md) |
+| [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | Abertura do índice e registro da Ata 02 | [Ata 02](ata-02.md) |
 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | Registro da Ata 03 | [Ata 03](ata-03.md) |
 | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | Registro da Ata 04 | [Ata 04](ata-04.md) |
 | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | Registro da Ata 05 | [Ata 05](ata-05.md) |
 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | Registro das atas das autoverificações das Etapas 6 e 7 | [Ata 06](ata-06.md) · [Ata 07](ata-07.md) |
+| [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | Registro da Ata 08 | [Ata 08](ata-08.md) |
 
 <p class="caption">Tabela 1 — Contribuição neste artefato.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026).</p>
@@ -61,6 +63,7 @@ A Tabela 2 lista as reuniões registradas até o momento.
 | `1.6` | 26/11/2026 | Inclui a Ata 05, sobre a autoverificação da Etapa 4 | [Luís Henrique Arruda Luna](https://github.com/Donnk61) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.7` | 26/11/2026 | Inclui as atas das autoverificações das Etapas 6 e 7 | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 | `1.8` | 29/11/2026 | Inclui a Ata 08, sobre a autoverificação da Etapa 2 | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `1.9` | 30/11/2026 | Explicita na Tabela 1 a autoria das Atas 02 e 08 e da estrutura inicial do índice | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Referências
 

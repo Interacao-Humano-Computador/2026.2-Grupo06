@@ -13,6 +13,7 @@ A Tabela 1 registra quem atuou neste artefato.
 | --- | --- | --- |
 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | Transposição da lista oficial e preenchimento dos itens | [Desenvolvimento](lista-verificacao.md#itens-de-desenvolvimento-do-projeto) |
 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | Itens de conteúdo da disciplina | [Conteúdo](lista-verificacao.md#itens-de-conteudo-da-disciplina) |
+| [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | Elaboração dos itens 14 e 15 (personas e HTA), participação na autoverificação de 27/09/2026 e revisão técnica | [Item 14](lista-verificacao.md#item-14-caio-breno-de-souza-bezerra), [Item 15](lista-verificacao.md#item-15-caio-breno-de-souza-bezerra) e [Vídeo](lista-verificacao.md#video-de-verificacao) |
 | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | Preenchimento das respostas com base na reunião de inspeção de 27/09/2026 e gravação do vídeo de verificação | [Desenvolvimento](lista-verificacao.md#itens-de-desenvolvimento-do-projeto), [Conteúdo](lista-verificacao.md#itens-de-conteudo-da-disciplina) e [Vídeo](lista-verificacao.md#video-de-verificacao) |
 | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | Elaboração do item 18 sobre os tipos de tarefa da CTT | [Item 18](lista-verificacao.md#item-18-luis-henrique-luna-de-arruda) |
 | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | Elaboração do item 16 sobre planos na HTA e preenchimento dos itens do grupo | [Item 16](lista-verificacao.md#item-16-heitor-pinheiro-goncalves-das-chagas) e [Itens do grupo](lista-verificacao.md#itens-elaborados-pelo-grupo) |
@@ -205,6 +206,7 @@ O item 18 complementa o item oficial 11, que confere se cada integrante modelou 
 | `1.4` | 05/10/2026 | Padroniza o vídeo em bloco expansível fechado, conforme os demais registros do projeto | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.5` | 06/10/2026 | Adiciona o item 18 sobre os tipos de tarefa da CTT | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.6` | 06/10/2026 | Elaboração dos itens 16 (Heitor) e 17 (Israel) e preenchimento de todos os itens elaborados pelo grupo (itens 13 a 18) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `1.7` | 30/11/2026 | Explicita na Tabela 1 a autoria dos itens 14 e 15, a participação na autoverificação e a revisão técnica | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Referências
 

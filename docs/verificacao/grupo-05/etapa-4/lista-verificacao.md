@@ -9,6 +9,8 @@ A Tabela 1 registra as contribuições na preparação desta lista.
 | Integrante | Contribuição | Artefato / atividade |
 | --- | --- | --- |
 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | Seleção dos critérios, definição do escopo e preenchimento da inspeção | Lista da Etapa 4 |
+| [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | Participação na reunião de inspeção de 14/10/2026, elaboração dos itens 16 e 17 na lista base e revisão técnica | [Vídeo de verificação](#video-de-verificacao) · [Lista da Etapa 4](../../listas/etapa-4.md) · [Histórico de versão](#historico-de-versao) |
+| [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01), [Israel Soares de Paiva](https://github.com/IsraelSoares-25) e [Luís Henrique Arruda Luna](https://github.com/Donnk61) | Participação na reunião de inspeção da Etapa 4 do Grupo 05 | [Vídeo de verificação](#video-de-verificacao) |
 | Codex (OpenAI) | Apoio à transcrição e à formatação da lista | [Agradecimentos](#agradecimentos) |
 
 <p class="caption">Tabela 1 — Contribuição na preparação da lista.</p>
@@ -95,6 +97,7 @@ O Codex (OpenAI) foi utilizado como apoio à transcrição e à formatação dos
 | `1.1` | 13/10/2026 | Revisão de linguagem e padronização das contribuições | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.2` | 14/10/2026 | Registro das respostas e evidências da inspeção do Grupo 05 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.3` | 19/11/2026 | Vínculo com a lista não preenchida da Etapa 4 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
+| `1.4` | 30/11/2026 | Registra na Tabela 1 os integrantes presentes na gravação de 14/10/2026 e a revisão técnica | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Referências
 

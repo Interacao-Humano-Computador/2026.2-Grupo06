@@ -47,14 +47,19 @@ O recorte individual do Israel concentrou a funcionalidade **Agendamento de Visi
 
 ## Agradecimentos
 
-Codex (OpenAI) apoiou a organização do artefato, incluindo a formatação e a conferência de referências.
+Codex (OpenAI) apoiou a organização do artefato, incluindo a formatação e a conferência de referências. A responsabilidade pelo conteúdo é dos autores.
 
 ## Histórico de versão
+
+A Tabela 3 registra as versões deste artefato.
 
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `0.1` | 26/11/2026 | Prepara a estrutura, as fontes e os campos de preenchimento | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) |
 | `1.0` | 30/11/2026 | Preenche a Tabela 2 com as técnicas das Etapas 1 a 8, os integrantes e as evidências | [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) |
+
+<p class="caption">Tabela 3 — Histórico de versão.</p>
+<p class="source">Fonte: elaboração do Grupo 06 (2026).</p>
 
 ## Referências
 

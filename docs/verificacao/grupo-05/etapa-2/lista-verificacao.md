@@ -14,6 +14,8 @@ A Tabela 1 registra quem atuou neste artefato.
 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | Transposição da lista oficial e preenchimento dos itens | [Desenvolvimento](lista-verificacao.md#itens-de-desenvolvimento-do-projeto) |
 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | Itens de conteúdo da disciplina | [Conteúdo](lista-verificacao.md#itens-de-conteudo-da-disciplina) |
 | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | Preenchimento das respostas com base na reunião de inspeção de 30/09/2026 e gravação do vídeo de verificação | [Desenvolvimento](lista-verificacao.md#itens-de-desenvolvimento-do-projeto), [Conteúdo](lista-verificacao.md#itens-de-conteudo-da-disciplina) e [Vídeo](lista-verificacao.md#video-de-verificacao) |
+| [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | Elaboração dos itens 14 e 15, participação na reunião de inspeção de 30/09/2026 e revisão técnica da ficha | [Vídeo](lista-verificacao.md#video-de-verificacao) e [Histórico de versão](lista-verificacao.md#historico-de-versao) |
+| [Israel Soares de Paiva](https://github.com/IsraelSoares-25) | Participação na reunião de inspeção de 30/09/2026 sobre a Etapa 2 do Grupo 05 | [Vídeo](lista-verificacao.md#video-de-verificacao) |
 
 <p class="caption">Tabela 1 — Contribuição neste artefato.</p>
 <p class="source">Fonte: elaboração do Grupo 06 (2026).</p>
@@ -172,6 +174,7 @@ BARBOSA, Simone Diniz Junqueira; SILVA, Bruno Santana da. Interação humano-com
 | `1.1` | 01/10/2026 | Adição do vídeo de verificação da Etapa 2 | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.2` | 01/10/2026 | Preenchimento dos itens de desenvolvimento e de conteúdo com base na reunião de inspeção de 30/09/2026 | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.3` | 05/10/2026 | Padroniza o vídeo em bloco expansível fechado, conforme os demais registros do projeto | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
+| `1.4` | 30/11/2026 | Explicita na Tabela 1 os participantes da inspeção de 30/09/2026, a autoria dos itens 14 e 15 e a revisão técnica | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Referências
 

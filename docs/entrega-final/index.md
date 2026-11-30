@@ -26,10 +26,10 @@ A Tabela 2 indica a página em que cada responsável preenche seus itens. Nos it
 
 | Item | Página | Quem preenche | Revisão prevista |
 | :---: | --- | --- | --- |
-| 1 | [Site escolhido](site-escolhido.md) | Caio | — |
-| 2 | [Ciclo de vida](ciclo-de-vida.md) | Israel | — |
-| 3 e 4 | [Planejamento e execução](planejamento-execucao.md) | Luís | Israel (item 3) |
-| 5 | [Resultados alcançados](resultados.md) | Heitor | — |
+| 1 | [Site escolhido](site-escolhido.md) | Caio | Bruno |
+| 2 | [Ciclo de vida](ciclo-de-vida.md) | Israel | Caio |
+| 3 e 4 | [Planejamento e execução](planejamento-execucao.md) | Luís (item 3) e Heitor (item 4) | Israel (item 3) e Bruno (item 4) |
+| 5 | [Resultados alcançados](resultados.md) | Heitor | Bruno |
 | 6 e 11 | [Ferramentas](ferramentas.md) | Heitor | Bruno |
 | 7 | [Técnicas](tecnicas.md) | Israel | Heitor |
 | 8 | [Contribuições por integrante](contribuicoes.md) | Cada pessoa na própria coluna | — |
@@ -49,13 +49,19 @@ As fichas e os gráficos da Etapa 8 incluem as correções verificadas em 26/11.
 
 ## Agradecimentos
 
-Codex (OpenAI) apoiou a organização do artefato, incluindo a formatação e a conferência de referências.
+Codex (OpenAI) apoiou a organização do artefato, incluindo a formatação e a conferência de referências. A responsabilidade pelo conteúdo é do autor.
 
 ## Histórico de versão
+
+A Tabela 3 registra as versões deste artefato.
 
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | --- | --- | --- |
 | `0.1` | 26/11/2026 | Organiza o menu e o checklist de preenchimento da entrega final | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `0.2` | 30/11/2026 | Atualiza revisores na Tabela 2 e padroniza legenda e fonte do histórico de versão | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+
+<p class="caption">Tabela 3 — Histórico de versão.</p>
+<p class="source">Fonte: elaboração do Grupo 06 (2026).</p>
 
 ## Referências
 

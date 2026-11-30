@@ -12,6 +12,7 @@ A Tabela 1 registra quem atuou neste artefato.
 | Integrante | Contribuição | Artefato / atividade |
 | --- | --- | --- |
 | [Bruno Ferreira Dornelas](https://github.com/brunnf) | Preenchimento e atualização da lista da Etapa 1 | [Planejamento geral](lista-verificacao.md#itens-do-planejamento-geral) |
+| [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | Transposição inicial da lista oficial e elaboração dos itens 3 e 4 (DECIDE e severidade de Nielsen) | [Item 3](lista-verificacao.md#item-3-caio-breno-de-souza-bezerra) e [Item 4](lista-verificacao.md#item-4-caio-breno-de-souza-bezerra) |
 | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | Alinhamento da lista oficial e preenchimento dos itens elaborados pelo grupo | [Desenvolvimento](lista-verificacao.md#itens-de-desenvolvimento-do-projeto) e [Itens do grupo](lista-verificacao.md#itens-elaborados-pelo-grupo) |
 | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | Elaboração do item 5 sobre a classificação do método de avaliação | [Item 5](lista-verificacao.md#item-5-luis-henrique-luna-de-arruda) |
 
@@ -162,6 +163,7 @@ O item 5 complementa o item 3: o item 3 confere se o planejamento passa pelas se
 | `1.8` | 05/10/2026 | Padroniza o vídeo em bloco expansível fechado, conforme os demais registros do projeto | [Bruno Ferreira Dornelas](https://github.com/brunnf) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `1.9` | 06/10/2026 | Adiciona o item 5 sobre a classificação do método de avaliação | [Luís Henrique Luna de Arruda](https://github.com/Donnk61) | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) |
 | `2.0` | 06/10/2026 | Preenchimento dos itens adicionais do grupo (itens 3, 4 e 5) | [Heitor Pinheiro Gonçalves das Chagas](https://github.com/Heitorovski01) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
+| `2.1` | 30/11/2026 | Explicita na Tabela 1 a autoria dos itens 3 e 4 e a transposição inicial da lista | [Caio Breno de Souza Bezerra](https://github.com/CaioBezerra-Dev) | [Bruno Ferreira Dornelas](https://github.com/brunnf) |
 
 ## Referências
 
