@@ -69,7 +69,7 @@ A condução das avaliações do Storyboard e da Análise de Tarefas apoia-se em
 
 | Instrumento | Finalidade | Descrição do recurso |
 | --- | --- | --- |
-| **Termo de Consentimento Livre e Esclarecido (TCLE)** | Garantia ética e conformidade | [Minuta específica da Etapa 4](israel/planejamento-avaliacao-storyboard.md#d-decidir-como-lidar-com-as-questoes-eticas) com esclarecimento dos objetivos, duração, desistência livre sem ônus, anonimato e autorização prévia de áudio/vídeo ([via assinada arquivada](../../assets/docs/tcle/tcle-israel-assinado.pdf)). |
+| **Termo de Consentimento Livre e Esclarecido (TCLE)** | Garantia ética e conformidade | [Minuta específica da Etapa 4](israel/tcle-avaliacao-etapa4.md), além das versões incorporadas aos planos de avaliação. O TCLE assinado da Etapa 2 não autoriza esta atividade. |
 | **Roteiro de Perguntas do Storyboard** | Coleta qualitativa sobre a narrativa | Conjunto de perguntas por cena e 8 questões avaliativas (`SB-Q1`–`SB-Q8`) focadas na clareza do contexto, lógica da sequência, etapas ausentes e utilidade do apoio computacional. |
 | **Roteiro de Perguntas da HTA** | Validação da decomposição e planos | Roteiro dividido em momento prévio (relato espontâneo), validação central da HTA (`AT-Q1`–`AT-Q5`) e consolidação pós-apresentação em linguagem acessível. |
 | **Material visual de apoio** | Apresentação durante a entrevista | Quadros `QD01–QD07` do Storyboard manual em alta resolução e diagrama em árvore da HTA (`flowchart LR`) com tabela de operações. |
